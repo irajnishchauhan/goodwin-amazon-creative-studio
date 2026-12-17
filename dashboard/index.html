@@ -147,6 +147,11 @@
     <span id="galleryCount"></span>
   </div>
   <div class="tabs" id="filterTabs"></div>
+  <div style="display:flex;gap:12px;align-items:center;margin-bottom:20px;flex-wrap:wrap;">
+    <label style="font-size:13px;color:var(--silver);font-weight:700;">Filter by SKU:</label>
+    <select id="skuFilter" onchange="setSkuFilter(this.value)" style="background:rgba(11,31,58,0.92);color:#FFF;border:1px solid var(--cyan);border-radius:10px;padding:8px 14px;font-size:13px;font-weight:700;"></select>
+    <button class="tab" onclick="showMore()">Load More (+24)</button>
+  </div>
   <div class="gallery" id="galleryGrid"></div>
 
   <div class="section-head" style="margin-top:42px;">
@@ -173,6 +178,8 @@
 <script>
 let STATE = null;
 let ACTIVE_FILTER = 'ALL';
+let ACTIVE_SKU = 'ALL';
+let PAGE_LIMIT = 36;
 
 async function loadState() {
   const res = await fetch('/api/state');
@@ -209,14 +216,24 @@ function renderAll() {
     `<button class="tab ${ACTIVE_FILTER===f?'active':''}" onclick="setFilter('${f}')">${f.replace(/_/g,' ')}</button>`
   ).join('');
 
+  const skuSel = document.getElementById('skuFilter');
+  const skuOpts = ['ALL', 'BRAND_STORE', ...STATE.skus.map(x => x.sku_id)];
+  skuSel.innerHTML = skuOpts.map(v => {
+    const info = STATE.skus.find(x => x.sku_id === v);
+    const label = v === 'ALL' ? 'All SKUs & Brand Store' : (v === 'BRAND_STORE' ? 'Amazon Brand Store (11)' : `${v} — ${info.product_name}`);
+    return `<option value="${v}" ${ACTIVE_SKU===v?'selected':''}>${label}</option>`;
+  }).join('');
+
   const list = STATE.creatives.filter(c => {
+    if (ACTIVE_SKU !== 'ALL' && c.sku_id !== ACTIVE_SKU) return false;
     if (ACTIVE_FILTER === 'ALL') return true;
     if (['Pending','Approved','Rejected'].includes(ACTIVE_FILTER)) return c.approval_status === ACTIVE_FILTER;
     return c.group === ACTIVE_FILTER;
   });
-  document.getElementById('galleryCount').textContent = `Showing ${list.length} of ${STATE.creatives.length} creatives`;
+  const visible = list.slice(0, PAGE_LIMIT);
+  document.getElementById('galleryCount').textContent = `Showing ${visible.length} of ${list.length} matching creatives (${STATE.creatives.length} total)`;
 
-  document.getElementById('galleryGrid').innerHTML = list.map(c => `
+  document.getElementById('galleryGrid').innerHTML = visible.map(c => `
     <div class="card">
       <div class="thumb-wrap" onclick="openLightbox('/files/${c.rel_path}', '${c.filename} — ${c.dimensions} — Score ${c.total_score}/100')">
         <img src="/files/${c.rel_path}?t=${Date.now()}" loading="lazy" alt="${c.label}">
@@ -267,7 +284,9 @@ function renderAll() {
   `).join('');
 }
 
-function setFilter(f) { ACTIVE_FILTER = f; renderAll(); }
+function setFilter(f) { ACTIVE_FILTER = f; PAGE_LIMIT = 36; renderAll(); }
+function setSkuFilter(s) { ACTIVE_SKU = s; PAGE_LIMIT = 36; renderAll(); }
+function showMore() { PAGE_LIMIT += 24; renderAll(); }
 function openLightbox(src, cap) {
   document.getElementById('lbImg').src = src;
   document.getElementById('lbCap').textContent = cap;

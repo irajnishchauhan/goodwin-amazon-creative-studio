@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; height: 100%; overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  color: #FFFFFF; -webkit-font-smoothing: antialiased;
+}
+.logo-pill {
+  display: inline-flex; align-items: center;
+  background: rgba(255,255,255,0.96); border-radius: 14px; padding: 10px 22px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.38);
+}
+.logo-pill img { display: block; height: 46px; width: auto; }
+.kicker {
+  font-size: 23px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+  color: #38BDF8; display: inline-flex; align-items: center; gap: 14px;
+}
+.kicker::before { content:''; width: 38px; height: 4px; background: linear-gradient(90deg,#1E88FF,#38BDF8); display:inline-block; }
+.glass-panel {
+  background: linear-gradient(180deg, rgba(11, 31, 58, 0.84) 0%, rgba(5, 12, 24, 0.92) 100%);
+  border: 1px solid rgba(203, 213, 225, 0.24);
+  border-radius: 24px;
+  box-shadow: 0 22px 50px rgba(0,0,0,0.45);
+}
+.floor-shadow {
+  position: absolute; border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 76%);
+  filter: blur(10px);
+}
+
+body { width:1464px; height:600px; position:relative; background:#05080F; }
+</style></head><body>
+    <div style="position:relative;width:1464px;height:600px;overflow:hidden;">
+      <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/templates/bg_hero_automotive_stage.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 70%;">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,15,0.88) 0%,rgba(7,20,38,0.84) 60%,rgba(5,8,15,0.95) 100%);"></div>
+      <div style="position:absolute;bottom:0;left:0;right:0;height:8px;background:linear-gradient(90deg,#0F3D91,#1E88FF,#38BDF8,#0F3D91);"></div>
+      <div style="position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 120px;">
+        <div class="logo-pill" style="padding:12px 26px;margin-bottom:30px;"><img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png" style="height:48px;"></div>
+        <div class="kicker" style="font-size:16px;margin-bottom:16px;">GOODWIN BATTERIES · INDIA</div>
+        <h2 style="font-size:72px;font-weight:900;letter-spacing:-0.025em;line-height:1.02;text-transform:uppercase;">YOUR TRUSTED <span style="color:#38BDF8;">POWER SOURCE.</span></h2>
+        <p style="margin-top:20px;font-size:25px;color:#E2E8F0;max-width:940px;line-height:1.4;">Power That Never Stops. Explore the official Goodwin Batteries Brand Store for Two-Wheeler, Inverter, SMF, Gold &amp; Lithium solutions.</p>
+      </div>
+    </div></body></html>

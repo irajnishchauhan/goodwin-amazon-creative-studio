@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; height: 100%; overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  color: #FFFFFF; -webkit-font-smoothing: antialiased;
+}
+.logo-pill {
+  display: inline-flex; align-items: center;
+  background: rgba(255,255,255,0.96); border-radius: 14px; padding: 10px 22px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.38);
+}
+.logo-pill img { display: block; height: 46px; width: auto; }
+.kicker {
+  font-size: 23px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase;
+  color: #38BDF8; display: inline-flex; align-items: center; gap: 14px;
+}
+.kicker::before { content:''; width: 38px; height: 4px; background: linear-gradient(90deg,#1E88FF,#38BDF8); display:inline-block; }
+.glass-panel {
+  background: linear-gradient(180deg, rgba(11, 31, 58, 0.84) 0%, rgba(5, 12, 24, 0.92) 100%);
+  border: 1px solid rgba(203, 213, 225, 0.24);
+  border-radius: 24px;
+  box-shadow: 0 22px 50px rgba(0,0,0,0.45);
+}
+.floor-shadow {
+  position: absolute; border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0) 76%);
+  filter: blur(10px);
+}
+
+body { width:2000px; height:2000px; position:relative; background:#05080F; }
+</style></head><body>
+    <div style="position:relative;width:2000px;height:2000px;background:linear-gradient(155deg,#05080F 0%,#071426 55%,#0B1F3A 100%);overflow:hidden;">
+      <div style="position:absolute;top:0;left:0;right:0;height:10px;background:linear-gradient(90deg,#0F3D91,#1E88FF,#38BDF8);"></div>
+      <div style="position:absolute;top:76px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;">
+        <div>
+          <div class="kicker" style="margin-bottom:14px;">PHYSICAL ARCHITECTURE</div>
+          <h1 style="font-size:84px;font-weight:900;letter-spacing:-0.02em;text-transform:uppercase;">PRECISION <span style="color:#38BDF8;">BUILD &amp; DESIGN</span></h1>
+        </div>
+        <div class="logo-pill"><img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png" style="height:48px;"></div>
+      </div>
+      <div style="position:absolute;top:350px;left:0;right:0;height:1040px;display:flex;align-items:center;justify-content:center;">
+        <div style="position:absolute;width:1080px;height:1080px;border-radius:50%;background:radial-gradient(circle,rgba(30,136,255,0.2) 0%,rgba(7,20,38,0) 68%);"></div>
+        <div class="floor-shadow" style="width:900px;height:110px;bottom:110px;"></div>
+        <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-lithium-ups-8ah/gw-lithium-ups-8ah_01.png" style="position:relative;z-index:2;max-height:760px;max-width:1280px;object-fit:contain;filter:drop-shadow(0 38px 65px rgba(0,0,0,0.92));">
+      </div>
+      <div style="position:absolute;top:370px;left:82px;width:430px;padding:26px 28px;z-index:6;border-left:5px solid #38BDF8;" class="glass-panel">
+        <div style="font-size:19px;font-weight:800;color:#38BDF8;letter-spacing:0.12em;">TERMINAL SPEC</div>
+        <div style="font-size:29px;font-weight:800;margin-top:6px;">F2 Faston</div>
+        <div style="font-size:21px;color:#CBD5E1;margin-top:8px;">Precision terminal layout engineered for clean, secure connection.</div>
+      </div>
+      <div style="position:absolute;top:370px;right:82px;width:430px;padding:26px 28px;z-index:6;border-right:5px solid #38BDF8;text-align:right;" class="glass-panel">
+        <div style="font-size:19px;font-weight:800;color:#38BDF8;letter-spacing:0.12em;">TECHNOLOGY</div>
+        <div style="font-size:29px;font-weight:800;margin-top:6px;">Lithium-Ion (LiFePO4)</div>
+        <div style="font-size:21px;color:#CBD5E1;margin-top:8px;">Factory-sealed authentic Goodwin build weighing 0.95 kg.</div>
+      </div>
+      <div style="position:absolute;left:96px;right:96px;bottom:84px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;z-index:6;">
+    <div class="glass-panel" style="padding:36px 38px;border-top:4px solid #38BDF8;">
+      <div style="font-size:21px;font-weight:800;color:#38BDF8;letter-spacing:0.14em;">PRECISION TERMINALS</div>
+      <div style="font-size:32px;font-weight:800;margin-top:8px;">F2 Faston Layout</div>
+      <div style="font-size:23px;color:#CBD5E1;margin-top:10px;line-height:1.38;">Clean terminal caps protect against accidental shorts during shipping &amp; install.</div>
+    </div>
+    <div class="glass-panel" style="padding:36px 38px;border-top:4px solid #38BDF8;">
+      <div style="font-size:21px;font-weight:800;color:#38BDF8;letter-spacing:0.14em;">SEALED CASING</div>
+      <div style="font-size:32px;font-weight:800;margin-top:8px;">Leak-Proof VRLA Body</div>
+      <div style="font-size:23px;color:#CBD5E1;margin-top:10px;line-height:1.38;">Impact-resistant sealed enclosure supports safe indoor UPS &amp; lighting use.</div>
+    </div>
+    <div class="glass-panel" style="padding:36px 38px;border-top:4px solid #38BDF8;">
+      <div style="font-size:21px;font-weight:800;color:#38BDF8;letter-spacing:0.14em;">GENUINE LABELING</div>
+      <div style="font-size:32px;font-weight:800;margin-top:8px;">Verified Technical Details</div>
+      <div style="font-size:23px;color:#CBD5E1;margin-top:10px;line-height:1.38;">Authentic Goodwin label prints exact 12V 8Ah rating.</div>
+    </div></div>
+    </div></body></html>

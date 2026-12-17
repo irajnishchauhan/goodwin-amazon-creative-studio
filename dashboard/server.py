@@ -37,12 +37,13 @@ def recompute_summary(state: dict) -> dict:
 
 def sync_approval_folders(creative: dict, new_status: str):
     fname = creative["filename"]
+    sku_id = creative.get("sku_id", "")
     src_export = ROOT / creative["rel_path"]
     for folder in ("Pending", "Approved", "Rejected"):
-        p = APPROVAL_DIR / folder / fname
-        if p.exists():
-            p.unlink()
-    target_dir = APPROVAL_DIR / new_status
+        for cand in (APPROVAL_DIR / folder / fname, APPROVAL_DIR / folder / sku_id / fname):
+            if cand.exists():
+                cand.unlink()
+    target_dir = (APPROVAL_DIR / new_status / sku_id) if (sku_id and sku_id.startswith("SKU_") and sku_id != "SKU_001") else (APPROVAL_DIR / new_status)
     target_dir.mkdir(parents=True, exist_ok=True)
     if src_export.exists():
         shutil.copy2(src_export, target_dir / fname)

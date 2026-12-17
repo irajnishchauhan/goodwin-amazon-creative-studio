@@ -10,7 +10,7 @@
       "slug": "gw-tz4lb",
       "product_name": "GW-TZ4LB (48 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "4Ah @ 20Hr Rate",
@@ -96,14 +96,14 @@
         "Exact *T&C footnote for 48* Months Warranty printed on battery label"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "PILOT_ACTIVE"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_002",
       "slug": "gw-tz5lb",
       "product_name": "GW-TZ5LB (48 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -189,14 +189,14 @@
         "Exact *T&C footnote for 48* Months Warranty printed on battery label"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_003",
       "slug": "gw-xl2-5lc",
       "product_name": "GW-XL2.5LC (48 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "2.5Ah @ 20Hr Rate",
@@ -283,14 +283,14 @@
         "Exact *T&C footnote for 48* Months Warranty printed on battery label"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_004",
       "slug": "gw-xl5lb",
       "product_name": "GW-XL5LB (48 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -376,14 +376,14 @@
         "Exact *T&C footnote for 48* Months Warranty printed on battery label"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_005",
       "slug": "gw-inverter-tubular",
       "product_name": "GW-INVERTER TUBULAR 150AH (72 Months)",
       "series": "Goodwin Home High-Crank",
-      "category": "Battery Finder",
+      "category": "Inverter & Tubular",
       "technology": "Tall Tubular",
       "voltage": "12V",
       "capacity": "150Ah @ 20Hr Rate",
@@ -424,14 +424,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_006",
       "slug": "gw-inverter-tubular-200ah",
       "product_name": "GW-INVERTER TUBULAR 200AH (72 Months)",
       "series": "Goodwin Home High-Crank",
-      "category": "Battery Finder",
+      "category": "Inverter & Tubular",
       "technology": "Tall Tubular",
       "voltage": "12V",
       "capacity": "200Ah @ 20Hr Rate",
@@ -472,14 +472,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_007",
       "slug": "gw-inverter-tubular-250ah",
       "product_name": "GW-INVERTER TUBULAR 250AH (72 Months)",
       "series": "Goodwin Home High-Crank",
-      "category": "Battery Finder",
+      "category": "Inverter & Tubular",
       "technology": "Tall Tubular",
       "voltage": "12V",
       "capacity": "250Ah @ 20Hr Rate",
@@ -520,14 +520,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_008",
       "slug": "gold-series-12v-12ah",
       "product_name": "GOLD SERIES 12V 12AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "12Ah @ 20Hr Rate",
@@ -565,14 +565,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_009",
       "slug": "gold-series-12v-15ah",
       "product_name": "GOLD SERIES 12V 15AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "15Ah @ 20Hr Rate",
@@ -610,14 +610,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_010",
       "slug": "gold-series-12v-17ah",
       "product_name": "GOLD SERIES 12V 17AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "17Ah @ 20Hr Rate",
@@ -655,14 +655,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_011",
       "slug": "gold-series-12v-7-2ah",
       "product_name": "GOLD SERIES 12V 7.2AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "7.2Ah @ 20Hr Rate",
@@ -700,14 +700,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_012",
       "slug": "gold-series-12v-9ah",
       "product_name": "GOLD SERIES 12V 9AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "9Ah @ 20Hr Rate",
@@ -745,14 +745,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_013",
       "slug": "gold-series-6v-4-2ah",
       "product_name": "GOLD SERIES 6V 4.2AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "6V",
       "capacity": "4.2Ah @ 20Hr Rate",
@@ -790,14 +790,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_014",
       "slug": "gold-series-6v-4-5ah",
       "product_name": "GOLD SERIES 6V 4.5AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "6V",
       "capacity": "4.5Ah @ 20Hr Rate",
@@ -835,14 +835,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_015",
       "slug": "gw-12smf8-ups",
       "product_name": "GW-12SMF8-UPS (12 Months)",
       "series": "Goodwin Industrial High-Crank",
-      "category": "Battery Finder",
+      "category": "VRLA & SMF Backup",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "8Ah @ 20Hr Rate",
@@ -883,14 +883,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_016",
       "slug": "gw-4smf5",
       "product_name": "GW-4SMF5 (6 Months)",
       "series": "Goodwin Industrial High-Crank",
-      "category": "Battery Finder",
+      "category": "VRLA & SMF Backup",
       "technology": "SMF / VRLA",
       "voltage": "4V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -931,14 +931,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_017",
       "slug": "gw-4v7ah-vrla",
       "product_name": "GW-4V7AH-VRLA (6 Months)",
       "series": "Goodwin Industrial High-Crank",
-      "category": "Battery Finder",
+      "category": "VRLA & SMF Backup",
       "technology": "SMF / VRLA",
       "voltage": "4V",
       "capacity": "7Ah @ 20Hr Rate",
@@ -978,14 +978,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_018",
       "slug": "gw-6v5ah",
       "product_name": "GW-6V5AH (6 Months)",
       "series": "Goodwin Industrial High-Crank",
-      "category": "Battery Finder",
+      "category": "VRLA & SMF Backup",
       "technology": "SMF / VRLA",
       "voltage": "6V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -1024,14 +1024,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_019",
       "slug": "gw-gold-14ah",
       "product_name": "GW-GOLD 14AH (12 Months)",
       "series": "Goodwin Gold High-Crank",
-      "category": "Battery Finder",
+      "category": "Gold Series VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "14Ah @ 20Hr Rate",
@@ -1071,14 +1071,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_020",
       "slug": "gw-lithium-agro-14ah",
       "product_name": "GW-LITHIUM-AGRO-14AH (12 Months)",
       "series": "Goodwin Lithium High-Crank",
-      "category": "Battery Finder",
+      "category": "Lithium Series",
       "technology": "Lithium-Ion (LiFePO4)",
       "voltage": "12V",
       "capacity": "14Ah @ 20Hr Rate",
@@ -1118,14 +1118,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_021",
       "slug": "gw-lithium-ups-8ah",
       "product_name": "GW-LITHIUM-UPS-8AH (12 Months)",
       "series": "Goodwin Lithium High-Crank",
-      "category": "Battery Finder",
+      "category": "Lithium Series",
       "technology": "Lithium-Ion (LiFePO4)",
       "voltage": "12V",
       "capacity": "8Ah @ 20Hr Rate",
@@ -1164,14 +1164,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_022",
       "slug": "gw-tz4lb-12m",
       "product_name": "GW-TZ4LB (12 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "4Ah @ 20Hr Rate",
@@ -1220,14 +1220,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_023",
       "slug": "gw-tz4lb-18m",
       "product_name": "GW-TZ4LB (18 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "4Ah @ 20Hr Rate",
@@ -1276,14 +1276,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_024",
       "slug": "gw-tz5lb-12m",
       "product_name": "GW-TZ5LB (12 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -1323,14 +1323,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_025",
       "slug": "gw-tz5lb-18m",
       "product_name": "GW-TZ5LB (18 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -1370,14 +1370,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_026",
       "slug": "gw-vrla-agro-14ah",
       "product_name": "GW-VRLA-AGRO-14AH (6 Months)",
       "series": "Goodwin Industrial High-Crank",
-      "category": "Battery Finder",
+      "category": "Agro & Utility VRLA",
       "technology": "SMF / VRLA",
       "voltage": "12V",
       "capacity": "14Ah @ 20Hr Rate",
@@ -1416,14 +1416,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_027",
       "slug": "gw-xl2-5lc-12m",
       "product_name": "GW-XL2.5LC (12 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "2.5Ah @ 20Hr Rate",
@@ -1464,14 +1464,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_028",
       "slug": "gw-xl2-5lc-18m",
       "product_name": "GW-XL2.5LC (18 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "2.5Ah @ 20Hr Rate",
@@ -1512,14 +1512,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_029",
       "slug": "gw-xl5lb-12m",
       "product_name": "GW-XL5LB (12 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -1559,14 +1559,14 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     },
     {
       "sku_id": "SKU_030",
       "slug": "gw-xl5lb-18m",
       "product_name": "GW-XL5LB (18 Months)",
       "series": "Goodwin SMF High-Crank",
-      "category": "Battery Finder",
+      "category": "Two-Wheeler VRLA",
       "technology": "SMF / Maintenance Free",
       "voltage": "12V",
       "capacity": "5Ah @ 20Hr Rate",
@@ -1606,7 +1606,7 @@
         "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
       ],
       "ready_for_creative_production": true,
-      "creative_status": "QUEUED_VERIFIED"
+      "creative_status": "EXPORTED_PENDING_REVIEW"
     }
   ]
 }
