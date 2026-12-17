@@ -1,7 +1,7 @@
 # Verified Product Specification Sheet — SKU_001 (GW-TZ4LB (48 Months))
 
 - **Official URL:** https://goodwinbatteries.in/products/gw-tz4lb
-- **Category:** Battery Finder
+- **Category:** Two-Wheeler VRLA
 - **Battery Series:** Goodwin SMF High-Crank
 - **Technology:** SMF / Maintenance Free
 - **Nominal Voltage:** 12V

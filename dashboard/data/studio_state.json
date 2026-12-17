@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:07:09",
+  "updated_at": "2026-12-17 13:20:28",
   "brand": "GOODWIN BATTERIES",
   "website": "https://goodwinbatteries.in/",
   "summary": {
@@ -931,7 +931,7 @@
     {
       "id": "GOODWIN_SKU001_01_MAIN_IMAGE",
       "filename": "GOODWIN_SKU001_01_MAIN_IMAGE.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_01_MAIN_IMAGE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_01_MAIN_IMAGE.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 1: Main Product Hero (Pure White)",
       "sku_id": "SKU_001",
@@ -969,7 +969,7 @@
     {
       "id": "GOODWIN_SKU001_02_KEY_FEATURES",
       "filename": "GOODWIN_SKU001_02_KEY_FEATURES.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_02_KEY_FEATURES.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_02_KEY_FEATURES.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 2: Key Product Features",
       "sku_id": "SKU_001",
@@ -1006,7 +1006,7 @@
     {
       "id": "GOODWIN_SKU001_03_TECH_SPECS",
       "filename": "GOODWIN_SKU001_03_TECH_SPECS.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_03_TECH_SPECS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_03_TECH_SPECS.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 3: Technical Specifications",
       "sku_id": "SKU_001",
@@ -1043,7 +1043,7 @@
     {
       "id": "GOODWIN_SKU001_04_APPLICATION",
       "filename": "GOODWIN_SKU001_04_APPLICATION.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_04_APPLICATION.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_04_APPLICATION.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 4: Application & Fitment",
       "sku_id": "SKU_001",
@@ -1080,7 +1080,7 @@
     {
       "id": "GOODWIN_SKU001_05_BUILD_DESIGN",
       "filename": "GOODWIN_SKU001_05_BUILD_DESIGN.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_05_BUILD_DESIGN.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_05_BUILD_DESIGN.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 5: Build & Physical Design",
       "sku_id": "SKU_001",
@@ -1117,7 +1117,7 @@
     {
       "id": "GOODWIN_SKU001_06_BENEFITS_USAGE",
       "filename": "GOODWIN_SKU001_06_BENEFITS_USAGE.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_06_BENEFITS_USAGE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_06_BENEFITS_USAGE.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 6: Benefits & Everyday Usage",
       "sku_id": "SKU_001",
@@ -1154,7 +1154,7 @@
     {
       "id": "GOODWIN_SKU001_07_DIMENSIONS",
       "filename": "GOODWIN_SKU001_07_DIMENSIONS.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_07_DIMENSIONS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_07_DIMENSIONS.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 7: Precision Product Dimensions",
       "sku_id": "SKU_001",
@@ -1191,7 +1191,7 @@
     {
       "id": "GOODWIN_SKU001_08_BRAND_STORY",
       "filename": "GOODWIN_SKU001_08_BRAND_STORY.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_08_BRAND_STORY.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_08_BRAND_STORY.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 8: Brand Story",
       "sku_id": "SKU_001",
@@ -1228,7 +1228,7 @@
     {
       "id": "GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE",
       "filename": "GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE.jpg",
-      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/SKU_001/GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE.jpg",
       "group": "Listing_Images",
       "label": "SKU_001 \u2014 Image 9: Customer Confidence & Care",
       "sku_id": "SKU_001",
@@ -10951,7 +10951,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_01_BRAND_STORY",
       "filename": "GOODWIN_APLUS_MODULE_01_BRAND_STORY.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_01_BRAND_STORY.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_01_BRAND_STORY.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 1: Brand Story Hero",
       "sku_id": "SKU_001",
@@ -10988,7 +10988,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER",
       "filename": "GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 2: Premium Product Banner",
       "sku_id": "SKU_001",
@@ -11025,7 +11025,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE",
       "filename": "GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 3: Engineering Features",
       "sku_id": "SKU_001",
@@ -11062,7 +11062,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_04_TECH_SPECS",
       "filename": "GOODWIN_APLUS_MODULE_04_TECH_SPECS.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_04_TECH_SPECS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_04_TECH_SPECS.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 4: Technical Specs Blueprint",
       "sku_id": "SKU_001",
@@ -11099,7 +11099,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_05_APPLICATIONS",
       "filename": "GOODWIN_APLUS_MODULE_05_APPLICATIONS.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_05_APPLICATIONS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_05_APPLICATIONS.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 5: Applications Showcase",
       "sku_id": "SKU_001",
@@ -11136,7 +11136,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_06_COMPARISON_CHART",
       "filename": "GOODWIN_APLUS_MODULE_06_COMPARISON_CHART.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_06_COMPARISON_CHART.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_06_COMPARISON_CHART.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 6: Range Comparison Chart",
       "sku_id": "SKU_001",
@@ -11173,7 +11173,7 @@
     {
       "id": "GOODWIN_APLUS_MODULE_07_CLOSING_BANNER",
       "filename": "GOODWIN_APLUS_MODULE_07_CLOSING_BANNER.jpg",
-      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_07_CLOSING_BANNER.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/SKU_001/GOODWIN_APLUS_MODULE_07_CLOSING_BANNER.jpg",
       "group": "A_Plus_Content",
       "label": "SKU_001 \u2014 A+ Module 7: Brand Closing Banner",
       "sku_id": "SKU_001",

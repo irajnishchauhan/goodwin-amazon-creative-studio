@@ -87,6 +87,9 @@ class StudioHandler(BaseHTTPRequestHandler):
         elif path == "/api/state":
             state = json.loads(STATE_PATH.read_text())
             self._send_json(state)
+        elif path == "/api/seo":
+            seo_path = ROOT / "02_PRODUCT_DATABASE/SKU_Master/amazon_india_seo_listings_30_skus.json"
+            self._send_json(json.loads(seo_path.read_text()) if seo_path.exists() else [])
         elif path.startswith("/files/"):
             rel = urllib.parse.unquote(path[len("/files/"):])
             self._send_file(ROOT / rel, download=("download" in qs))

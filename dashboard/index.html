@@ -27,12 +27,11 @@
   .title p { font-size: 13px; color: var(--cyan); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 2px; font-weight: 700; }
   .meta { text-align: right; font-size: 13px; color: var(--muted); }
   .meta b { color: #FFF; }
+  .mode-pill { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; margin-left: 8px; background: rgba(34,197,94,0.2); color: #86EFAC; border: 1px solid rgba(34,197,94,0.4); }
+  .mode-pill.static { background: rgba(56,189,248,0.18); color: var(--cyan); border-color: rgba(56,189,248,0.4); }
 
   .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; margin-bottom: 28px; }
-  .kpi {
-    background: rgba(11,31,58,0.75); border: 1px solid var(--border); border-radius: 16px;
-    padding: 18px 20px; border-top: 3px solid var(--electric);
-  }
+  .kpi { background: rgba(11,31,58,0.75); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; border-top: 3px solid var(--electric); }
   .kpi .val { font-size: 32px; font-weight: 900; color: #FFF; margin-top: 6px; }
   .kpi .lbl { font-size: 11px; font-weight: 700; color: var(--silver); letter-spacing: 0.12em; text-transform: uppercase; }
   .kpi.ok { border-top-color: var(--ok); }
@@ -40,79 +39,56 @@
   .kpi.err { border-top-color: var(--err); }
 
   .alerts { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin-bottom: 30px; }
-  .alert {
-    background: rgba(15,23,42,0.85); border: 1px solid rgba(245,158,11,0.35); border-left: 4px solid var(--warn);
-    border-radius: 12px; padding: 14px 16px;
-  }
+  .alert { background: rgba(15,23,42,0.85); border: 1px solid rgba(245,158,11,0.35); border-left: 4px solid var(--warn); border-radius: 12px; padding: 14px 16px; }
   .alert.HIGH { border-left-color: var(--err); border-color: rgba(239,68,68,0.4); }
   .alert .sev { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; color: var(--warn); }
   .alert.HIGH .sev { color: #FCA5A5; }
   .alert h4 { font-size: 14px; margin: 4px 0; }
   .alert p { font-size: 12px; color: var(--silver); line-height: 1.4; }
 
-  .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; align-items: center; }
-  .tab {
-    background: rgba(11,31,58,0.8); color: var(--silver); border: 1px solid var(--border);
-    padding: 9px 16px; border-radius: 999px; cursor: pointer; font-size: 13px; font-weight: 700;
-    transition: all 0.15s;
-  }
+  .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
+  .tab { background: rgba(11,31,58,0.8); color: var(--silver); border: 1px solid var(--border); padding: 9px 16px; border-radius: 999px; cursor: pointer; font-size: 13px; font-weight: 700; transition: all 0.15s; }
   .tab.active, .tab:hover { background: var(--royal); color: #FFF; border-color: var(--cyan); }
 
-  .section-head { display: flex; justify-content: space-between; align-items: center; margin: 28px 0 14px; }
+  .section-head { display: flex; justify-content: space-between; align-items: center; margin: 28px 0 14px; flex-wrap: wrap; gap: 10px; }
   .section-head h2 { font-size: 18px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
   .section-head span { font-size: 13px; color: var(--muted); }
 
   .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
-  .card {
-    background: rgba(11,31,58,0.82); border: 1px solid var(--border); border-radius: 18px;
-    overflow: hidden; display: flex; flex-direction: column;
-  }
-  .thumb-wrap {
-    position: relative; background: #020617; height: 220px; display: flex; align-items: center; justify-content: center;
-    cursor: zoom-in; overflow: hidden;
-  }
+  .card { background: rgba(11,31,58,0.82); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
+  .thumb-wrap { position: relative; background: #020617; height: 220px; display: flex; align-items: center; justify-content: center; cursor: zoom-in; overflow: hidden; }
   .thumb-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; }
-  .badge {
-    position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 999px;
-    font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-  }
+  .badge { position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
   .badge.Pending { background: rgba(245,158,11,0.92); color: #05080F; }
   .badge.Approved { background: rgba(34,197,94,0.92); color: #05080F; }
   .badge.Rejected { background: rgba(239,68,68,0.92); color: #FFF; }
-  .score-pill {
-    position: absolute; top: 10px; right: 10px; background: rgba(5,8,15,0.88);
-    border: 1px solid var(--cyan); color: var(--cyan); padding: 4px 10px; border-radius: 999px;
-    font-size: 12px; font-weight: 800;
-  }
+  .score-pill { position: absolute; top: 10px; right: 10px; background: rgba(5,8,15,0.88); border: 1px solid var(--cyan); color: var(--cyan); padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; }
   .card-body { padding: 16px 18px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
   .card-title { font-size: 15px; font-weight: 800; color: #FFF; }
   .card-meta { font-size: 12px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; }
   .score-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11px; color: var(--silver); }
   .actions { display: flex; gap: 8px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); }
-  .btn {
-    flex: 1; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border);
-    background: rgba(15,23,42,0.9); color: #FFF; font-size: 12px; font-weight: 700; cursor: pointer; text-align: center; text-decoration: none;
-  }
+  .btn { flex: 1; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: rgba(15,23,42,0.9); color: #FFF; font-size: 12px; font-weight: 700; cursor: pointer; text-align: center; text-decoration: none; }
   .btn.approve:hover { background: var(--ok); color: #05080F; border-color: var(--ok); }
   .btn.reject:hover { background: var(--err); color: #FFF; border-color: var(--err); }
   .btn.dl { background: rgba(15,61,145,0.65); border-color: rgba(56,189,248,0.45); }
   .btn.dl:hover { background: var(--electric); }
   .rev-list { font-size: 11px; color: var(--muted); background: rgba(5,8,15,0.55); padding: 8px 10px; border-radius: 8px; max-height: 76px; overflow-y: auto; }
 
+  .seo-box { background: rgba(11,31,58,0.82); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin-bottom: 30px; }
+  .seo-field { margin-top: 14px; }
+  .seo-field label { display: flex; justify-content: space-between; font-size: 11px; font-weight: 800; color: var(--cyan); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+  .seo-field pre { background: rgba(5,8,15,0.75); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-family: inherit; font-size: 13px; color: #E2E8F0; white-space: pre-wrap; line-height: 1.48; }
+
   table { width: 100%; border-collapse: collapse; background: rgba(11,31,58,0.75); border-radius: 16px; overflow: hidden; border: 1px solid var(--border); }
   th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; }
   th { background: rgba(7,20,38,0.95); color: var(--cyan); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
   .prog { width: 96px; height: 8px; background: rgba(255,255,255,0.12); border-radius: 99px; overflow: hidden; display: inline-block; vertical-align: middle; margin-right: 8px; }
   .prog > i { display: block; height: 100%; background: linear-gradient(90deg, var(--electric), var(--cyan)); }
-  .asin-input {
-    background: rgba(5,8,15,0.85); color: #FFF; border: 1px solid var(--border); border-radius: 8px;
-    padding: 5px 8px; font-size: 12px; width: 145px;
-  }
+  .asin-input { background: rgba(5,8,15,0.85); color: #FFF; border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; font-size: 12px; width: 145px; }
   .save-mini { background: var(--royal); color: #FFF; border: none; border-radius: 8px; padding: 6px 10px; font-size: 11px; font-weight: 700; cursor: pointer; margin-left: 6px; }
 
-  .modal {
-    position: fixed; inset: 0; background: rgba(2,6,23,0.92); display: none; align-items: center; justify-content: center; z-index: 99; padding: 28px;
-  }
+  .modal { position: fixed; inset: 0; background: rgba(2,6,23,0.92); display: none; align-items: center; justify-content: center; z-index: 99; padding: 28px; }
   .modal.open { display: flex; }
   .modal-inner { max-width: 92vw; max-height: 92vh; text-align: center; }
   .modal-inner img { max-width: 88vw; max-height: 80vh; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,0.8); }
@@ -122,10 +98,10 @@
 <body>
   <div class="topbar">
     <div class="brand-lockup">
-      <div class="logo-box"><img src="/files/01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png" alt="Goodwin Batteries"></div>
+      <div class="logo-box"><img id="brandLogo" src="" alt="Goodwin Batteries"></div>
       <div class="title">
-        <h1>GOODWIN AMAZON CREATIVE STUDIO</h1>
-        <p>Live Production Dashboard · Connected to Project Files</p>
+        <h1>GOODWIN AMAZON CREATIVE STUDIO <span id="modeBadge" class="mode-pill">LOADING</span></h1>
+        <p>30-SKU Catalog · 491 Amazon-Ready Creatives · Zero-Fabrication System</p>
       </div>
     </div>
     <div class="meta">
@@ -143,7 +119,7 @@
   <div class="alerts" id="alertsBox"></div>
 
   <div class="section-head">
-    <h2>Creative Preview Gallery &amp; Live Approval Queue</h2>
+    <h2>Creative Preview Gallery &amp; Approval Queue</h2>
     <span id="galleryCount"></span>
   </div>
   <div class="tabs" id="filterTabs"></div>
@@ -155,8 +131,21 @@
   <div class="gallery" id="galleryGrid"></div>
 
   <div class="section-head" style="margin-top:42px;">
-    <h2>Master SKU Completion Tracker (Editable Amazon ASINs)</h2>
-    <span>Edits persist directly to <code>02_PRODUCT_DATABASE/SKU_Master/sku_database.json</code></span>
+    <h2>Amazon India SEO Listing Copy (Humanized · 30 SKUs)</h2>
+    <span>Titles &le; 200 chars · 5 Bullets · Backend Search Terms &le; 249 bytes</span>
+  </div>
+  <div class="seo-box">
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+      <label style="font-size:13px;color:var(--silver);font-weight:700;">Select SKU:</label>
+      <select id="seoSkuSelect" onchange="renderSeo()" style="background:rgba(5,8,15,0.9);color:#FFF;border:1px solid var(--cyan);border-radius:10px;padding:8px 14px;font-size:13px;font-weight:700;"></select>
+      <button class="save-mini" style="padding:8px 14px;font-size:12px;" onclick="copyAllSeo()">Copy Full Listing Copy</button>
+    </div>
+    <div id="seoContent"></div>
+  </div>
+
+  <div class="section-head" style="margin-top:42px;">
+    <h2>Master 30-SKU Completion Tracker</h2>
+    <span id="tableHint"></span>
   </div>
   <table>
     <thead>
@@ -177,20 +166,48 @@
 
 <script>
 let STATE = null;
+let SEO_LIST = [];
+let IS_LOCAL_API = false;
 let ACTIVE_FILTER = 'ALL';
 let ACTIVE_SKU = 'ALL';
 let PAGE_LIMIT = 36;
 
+function fileUrl(relPath, download = false) {
+  if (IS_LOCAL_API) return `/files/${relPath}${download ? '?download=1' : ''}`;
+  return `../${relPath}`;
+}
+
 async function loadState() {
-  const res = await fetch('/api/state');
-  STATE = await res.json();
+  try {
+    const r = await fetch('/api/state');
+    if (!r.ok) throw new Error('No local API');
+    STATE = await r.json();
+    IS_LOCAL_API = true;
+    const sr = await fetch('/api/seo');
+    if (sr.ok) SEO_LIST = await sr.json();
+  } catch (e) {
+    IS_LOCAL_API = false;
+    const r = await fetch('./data/studio_state.json');
+    STATE = await r.json();
+    try {
+      const sr = await fetch('../02_PRODUCT_DATABASE/SKU_Master/amazon_india_seo_listings_30_skus.json');
+      if (sr.ok) SEO_LIST = await sr.json();
+    } catch (_) {}
+  }
+  document.getElementById('brandLogo').src = fileUrl('01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png');
+  const mb = document.getElementById('modeBadge');
+  mb.textContent = IS_LOCAL_API ? 'LIVE LOCAL EDITABLE' : 'STATIC WEB SHOWCASE';
+  mb.className = 'mode-pill' + (IS_LOCAL_API ? '' : ' static');
+  document.getElementById('tableHint').textContent = IS_LOCAL_API
+    ? 'Live edits persist directly to 02_PRODUCT_DATABASE/SKU_Master/sku_database.json'
+    : 'Run `python3 dashboard/server.py` locally to edit ASINs and sync approval folders';
   renderAll();
+  initSeoSelector();
 }
 
 function renderAll() {
   const s = STATE.summary;
   document.getElementById('updatedAt').innerHTML = `Last Synced: <b>${STATE.updated_at}</b>`;
-
   const kpis = [
     ['Total SKUs Audited', s.total_skus, ''],
     ['Ready for Production', s.products_ready, 'ok'],
@@ -220,7 +237,7 @@ function renderAll() {
   const skuOpts = ['ALL', 'BRAND_STORE', ...STATE.skus.map(x => x.sku_id)];
   skuSel.innerHTML = skuOpts.map(v => {
     const info = STATE.skus.find(x => x.sku_id === v);
-    const label = v === 'ALL' ? 'All SKUs & Brand Store' : (v === 'BRAND_STORE' ? 'Amazon Brand Store (11)' : `${v} — ${info.product_name}`);
+    const label = v === 'ALL' ? 'All SKUs & Brand Store (491)' : (v === 'BRAND_STORE' ? 'Amazon Brand Store (11)' : `${v} — ${info.product_name}`);
     return `<option value="${v}" ${ACTIVE_SKU===v?'selected':''}>${label}</option>`;
   }).join('');
 
@@ -235,8 +252,8 @@ function renderAll() {
 
   document.getElementById('galleryGrid').innerHTML = visible.map(c => `
     <div class="card">
-      <div class="thumb-wrap" onclick="openLightbox('/files/${c.rel_path}', '${c.filename} — ${c.dimensions} — Score ${c.total_score}/100')">
-        <img src="/files/${c.rel_path}?t=${Date.now()}" loading="lazy" alt="${c.label}">
+      <div class="thumb-wrap" onclick="openLightbox('${fileUrl(c.rel_path)}', '${c.filename} — ${c.dimensions} — Score ${c.total_score}/100')">
+        <img src="${fileUrl(c.rel_path)}" loading="lazy" alt="${c.label}">
         <span class="badge ${c.approval_status}">${c.approval_status}</span>
         <span class="score-pill">${c.total_score}/100 · ${c.grade}</span>
       </div>
@@ -258,9 +275,8 @@ function renderAll() {
           ${c.revision_history.map(r => `<div><b>${r.version}</b> (${r.timestamp}): ${r.note}</div>`).join('')}
         </div>
         <div class="actions">
-          <button class="btn approve" onclick="setApproval('${c.id}','Approved')">Approve</button>
-          <button class="btn reject" onclick="setApproval('${c.id}','Rejected')">Reject</button>
-          <a class="btn dl" href="/files/${c.rel_path}?download=1">Download</a>
+          ${IS_LOCAL_API ? `<button class="btn approve" onclick="setApproval('${c.id}','Approved')">Approve</button><button class="btn reject" onclick="setApproval('${c.id}','Rejected')">Reject</button>` : ''}
+          <a class="btn dl" href="${fileUrl(c.rel_path, true)}" download="${c.filename}">Download JPG</a>
         </div>
       </div>
     </div>
@@ -277,11 +293,43 @@ function renderAll() {
       <td>${s.aplus_done}/7</td>
       <td><span class="prog"><i style="width:${s.completion_pct}%"></i></span>${s.completion_pct}%</td>
       <td>
-        <input class="asin-input" id="asin_${s.sku_id}" value="${s.amazon_asin === 'PENDING_CLIENT_INPUT' ? '' : s.amazon_asin}" placeholder="Enter ASIN...">
-        <button class="save-mini" onclick="saveAsin('${s.sku_id}')">Save</button>
+        ${IS_LOCAL_API
+          ? `<input class="asin-input" id="asin_${s.sku_id}" value="${s.amazon_asin === 'PENDING_CLIENT_INPUT' ? '' : s.amazon_asin}" placeholder="Enter ASIN..."><button class="save-mini" onclick="saveAsin('${s.sku_id}')">Save</button>`
+          : `<span style="color:var(--muted)">${s.amazon_asin}</span>`}
       </td>
     </tr>
   `).join('');
+}
+
+function initSeoSelector() {
+  const sel = document.getElementById('seoSkuSelect');
+  if (!SEO_LIST.length) {
+    document.getElementById('seoContent').innerHTML = '<p style="margin-top:12px;color:var(--muted)">SEO listing file not loaded.</p>';
+    return;
+  }
+  sel.innerHTML = SEO_LIST.map(r => `<option value="${r.sku_id}">${r.sku_id} — ${r.product_name} (${r.category})</option>`).join('');
+  renderSeo();
+}
+
+function renderSeo() {
+  const sid = document.getElementById('seoSkuSelect').value;
+  const r = SEO_LIST.find(x => x.sku_id === sid) || SEO_LIST[0];
+  if (!r) return;
+  document.getElementById('seoContent').innerHTML = `
+    <div class="seo-field"><label><span>Amazon SEO Title (${r.title_chars} / 200 chars)</span></label><pre>${r.amazon_title}</pre></div>
+    <div class="seo-field"><label><span>5 Conversion Bullet Points</span></label><pre>• ${r.bullet_1}\n• ${r.bullet_2}\n• ${r.bullet_3}\n• ${r.bullet_4}\n• ${r.bullet_5}</pre></div>
+    <div class="seo-field"><label><span>Product Description (Humanized)</span></label><pre>${r.product_description}</pre></div>
+    <div class="seo-field"><label><span>Backend Search Terms (${r.backend_bytes} / 249 bytes)</span></label><pre>${r.backend_search_terms}</pre></div>
+  `;
+}
+
+function copyAllSeo() {
+  const sid = document.getElementById('seoSkuSelect').value;
+  const r = SEO_LIST.find(x => x.sku_id === sid);
+  if (!r) return;
+  const txt = `TITLE:\n${r.amazon_title}\n\nBULLETS:\n- ${r.bullet_1}\n- ${r.bullet_2}\n- ${r.bullet_3}\n- ${r.bullet_4}\n- ${r.bullet_5}\n\nDESCRIPTION:\n${r.product_description}\n\nBACKEND SEARCH TERMS:\n${r.backend_search_terms}`;
+  navigator.clipboard.writeText(txt);
+  alert(`Copied full Amazon India SEO copy for ${r.sku_id} (${r.product_name})!`);
 }
 
 function setFilter(f) { ACTIVE_FILTER = f; PAGE_LIMIT = 36; renderAll(); }
@@ -294,18 +342,12 @@ function openLightbox(src, cap) {
 }
 async function setApproval(id, status) {
   const note = status === 'Rejected' ? (prompt('Optional revision note for rejection:') || 'Marked for revision.') : 'Approved via Creative Studio Dashboard.';
-  await fetch('/api/approval', {
-    method: 'POST', headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({id, status, note})
-  });
+  await fetch('/api/approval', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({id, status, note}) });
   await loadState();
 }
 async function saveAsin(sku_id) {
   const val = document.getElementById('asin_' + sku_id).value;
-  await fetch('/api/sku-asin', {
-    method: 'POST', headers: {'Content-Type': 'application/json'},
-    body: JSON.stringify({sku_id, amazon_asin: val})
-  });
+  await fetch('/api/sku-asin', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({sku_id, amazon_asin: val}) });
   await loadState();
 }
 
