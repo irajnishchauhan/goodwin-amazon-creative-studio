@@ -1,0 +1,1612 @@
+{
+  "brand": "GOODWIN BATTERIES",
+  "source": "https://goodwinbatteries.in/",
+  "total_skus": 30,
+  "ready_skus": 30,
+  "pilot_sku": "SKU_001 (GW-TZ4LB \u2014 48 Months)",
+  "skus": [
+    {
+      "sku_id": "SKU_001",
+      "slug": "gw-tz4lb",
+      "product_name": "GW-TZ4LB (48 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "4Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 85 mm",
+      "filled_weight": "1.45 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "48 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "Vibration Resistant",
+        "Zero Maintenance",
+        "High Cranking Power"
+      ],
+      "verified_summary": "Reliable starting power designed for Indian riding conditions.",
+      "source_url": "https://goodwinbatteries.in/products/gw-tz4lb",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_01.png",
+          "filename": "gw-tz4lb_01.png",
+          "width": 3498,
+          "height": 2764,
+          "mode": "RGBA",
+          "alt": "GW-TZ4LB (48 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ4LB%20/TZ4LB__Green%2048M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_02.png",
+          "filename": "gw-tz4lb_02.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 1",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ4LB%20/TZ4LB%203.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_03.png",
+          "filename": "gw-tz4lb_03.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 2",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ4LB%20/TZ4LB%204.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_04.png",
+          "filename": "gw-tz4lb_04.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 3",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ4LB%20/TZ4LB%205.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_05.png",
+          "filename": "gw-tz4lb_05.png",
+          "width": 6000,
+          "height": 4970,
+          "mode": "RGBA",
+          "alt": "Gallery view 4",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ4LB%20/TZ4LB%20Side_GREEN%2048M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_06.png",
+          "filename": "gw-tz4lb_06.png",
+          "width": 3498,
+          "height": 2764,
+          "mode": "RGBA",
+          "alt": "Gallery view 5",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2012%20Months/TZ4LB__Green%2012M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)",
+        "Exact *T&C footnote for 48* Months Warranty printed on battery label"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "PILOT_ACTIVE"
+    },
+    {
+      "sku_id": "SKU_002",
+      "slug": "gw-tz5lb",
+      "product_name": "GW-TZ5LB (48 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 105 mm",
+      "filled_weight": "1.75 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "48 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "High Capacity",
+        "Electronic Ready",
+        "Weather Proof"
+      ],
+      "verified_summary": "Advanced power delivery for modern two wheelers with extra electronics.",
+      "source_url": "https://goodwinbatteries.in/products/gw-tz5lb",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_01.png",
+          "filename": "gw-tz5lb_01.png",
+          "width": 1024,
+          "height": 833,
+          "mode": "RGBA",
+          "alt": "GW-TZ5LB (48 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/mockup-tz5lb.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_02.png",
+          "filename": "gw-tz5lb_02.png",
+          "width": 4096,
+          "height": 3334,
+          "mode": "RGBA",
+          "alt": "Gallery view 1",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ5LB%20/TZ5LB%20GREEN.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_03.png",
+          "filename": "gw-tz5lb_03.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 2",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ5LB%20/TZ5LB%204.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_04.png",
+          "filename": "gw-tz5lb_04.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 3",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ5LB%20/TZ5LB%205.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_05.png",
+          "filename": "gw-tz5lb_05.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 4",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ5LB%20/TZ5LB%203.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb/gw-tz5lb_06.png",
+          "filename": "gw-tz5lb_06.png",
+          "width": 5000,
+          "height": 4142,
+          "mode": "RGBA",
+          "alt": "Gallery view 5",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/TZ5LB%20/TZ5LB%20Side%20GREEN.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)",
+        "Exact *T&C footnote for 48* Months Warranty printed on battery label"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_003",
+      "slug": "gw-xl2-5lc",
+      "product_name": "GW-XL2.5LC (48 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "2.5Ah @ 20Hr Rate",
+      "dimensions_mm": "80 x 70 x 105 mm",
+      "filled_weight": "0.95 kg",
+      "terminal_layout": "Left Positive (+)",
+      "warranty": "48 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle",
+        "Kick Start"
+      ],
+      "verified_selling_points": [
+        "Compact Design",
+        "Rapid Charge",
+        "Durable"
+      ],
+      "verified_summary": "Compact and powerful battery optimized for kick-start and basic electricals.",
+      "source_url": "https://goodwinbatteries.in/products/gw-xl2-5lc",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_01.png",
+          "filename": "gw-xl2-5lc_01.png",
+          "width": 1024,
+          "height": 787,
+          "mode": "RGBA",
+          "alt": "GW-XL2.5LC (48 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/mockup-xl25lc.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_02.png",
+          "filename": "gw-xl2-5lc_02.png",
+          "width": 5739,
+          "height": 4412,
+          "mode": "RGBA",
+          "alt": "Gallery view 1",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/xl2.5lc/XL2.5LC%20GREEN%2048M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_03.png",
+          "filename": "gw-xl2-5lc_03.png",
+          "width": 1374,
+          "height": 1145,
+          "mode": "RGB",
+          "alt": "Gallery view 2",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/xl2.5lc/XL2.5LC%203.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_04.png",
+          "filename": "gw-xl2-5lc_04.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 3",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/xl2.5lc/XL2.5LC%205.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_05.png",
+          "filename": "gw-xl2-5lc_05.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 4",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/xl2.5lc/XL2.5LC%204.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc/gw-xl2-5lc_06.png",
+          "filename": "gw-xl2-5lc_06.png",
+          "width": 3990,
+          "height": 4647,
+          "mode": "RGBA",
+          "alt": "Gallery view 5",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/xl2.5lc/XL2.5LC%20Side%20GREEN%2048M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)",
+        "Exact *T&C footnote for 48* Months Warranty printed on battery label"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_004",
+      "slug": "gw-xl5lb",
+      "product_name": "GW-XL5LB (48 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "120 x 60 x 130 mm",
+      "filled_weight": "1.80 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "48 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "Spill Proof",
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "High performance battery providing quick and consistent starts.",
+      "source_url": "https://goodwinbatteries.in/products/gw-xl5lb",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_01.png",
+          "filename": "gw-xl5lb_01.png",
+          "width": 3792,
+          "height": 3892,
+          "mode": "RGBA",
+          "alt": "GW-XL5LB (48 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/XL5LB%20/XL5LB__BLACK%20GREEN%2048M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_02.png",
+          "filename": "gw-xl5lb_02.png",
+          "width": 1374,
+          "height": 1145,
+          "mode": "RGB",
+          "alt": "Gallery view 1",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/XL5LB%20/XL5LB%205.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_03.png",
+          "filename": "gw-xl5lb_03.png",
+          "width": 1291,
+          "height": 1218,
+          "mode": "RGB",
+          "alt": "Gallery view 2",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/XL5LB%20/XL5LB%203.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_04.png",
+          "filename": "gw-xl5lb_04.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 3",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/XL5LB%20/XL5LB%204%20(2).png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_05.png",
+          "filename": "gw-xl5lb_05.png",
+          "width": 6000,
+          "height": 5819,
+          "mode": "RGBA",
+          "alt": "Gallery view 4",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/XL5LB%20/XL5LB__Side%20GREEN%2048M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_06.jpg",
+          "filename": "gw-xl5lb_06.jpg",
+          "width": 997,
+          "height": 1024,
+          "mode": "RGB",
+          "alt": "Gallery view 5",
+          "source_url": "https://goodwinbatteries.in/assets/products/mockup-xl5lb.jpg"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)",
+        "Exact *T&C footnote for 48* Months Warranty printed on battery label"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_005",
+      "slug": "gw-inverter-tubular",
+      "product_name": "GW-INVERTER TUBULAR 150AH (72 Months)",
+      "series": "Goodwin Home High-Crank",
+      "category": "Battery Finder",
+      "technology": "Tall Tubular",
+      "voltage": "12V",
+      "capacity": "150Ah @ 20Hr Rate",
+      "dimensions_mm": "505 x 190 x 410 mm",
+      "filled_weight": "58.0 kg",
+      "terminal_layout": "L-Type",
+      "warranty": "72 Months",
+      "applications": [
+        "Home Inverter",
+        "Solar",
+        "UPS"
+      ],
+      "verified_selling_points": [
+        "Tall Tubular",
+        "Low Maintenance",
+        "Long Life"
+      ],
+      "verified_summary": "High capacity tall tubular battery for uninterrupted power supply in homes and offices.",
+      "source_url": "https://goodwinbatteries.in/products/gw-inverter-tubular",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-inverter-tubular/gw-inverter-tubular_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-inverter-tubular/gw-inverter-tubular_01.png",
+          "filename": "gw-inverter-tubular_01.png",
+          "width": 1316,
+          "height": 1165,
+          "mode": "RGBA",
+          "alt": "GW-INVERTER TUBULAR 150AH (72 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Inverter%20Battery%20150AH.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_006",
+      "slug": "gw-inverter-tubular-200ah",
+      "product_name": "GW-INVERTER TUBULAR 200AH (72 Months)",
+      "series": "Goodwin Home High-Crank",
+      "category": "Battery Finder",
+      "technology": "Tall Tubular",
+      "voltage": "12V",
+      "capacity": "200Ah @ 20Hr Rate",
+      "dimensions_mm": "505 x 190 x 410 mm",
+      "filled_weight": "58.0 kg",
+      "terminal_layout": "L-Type",
+      "warranty": "72 Months",
+      "applications": [
+        "Home Inverter",
+        "Solar",
+        "UPS"
+      ],
+      "verified_selling_points": [
+        "Tall Tubular",
+        "Low Maintenance",
+        "Long Life"
+      ],
+      "verified_summary": "High capacity tall tubular battery for uninterrupted power supply in homes and offices.",
+      "source_url": "https://goodwinbatteries.in/products/gw-inverter-tubular-200ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-inverter-tubular-200ah/gw-inverter-tubular-200ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-inverter-tubular-200ah/gw-inverter-tubular-200ah_01.png",
+          "filename": "gw-inverter-tubular-200ah_01.png",
+          "width": 1316,
+          "height": 1165,
+          "mode": "RGBA",
+          "alt": "GW-INVERTER TUBULAR 200AH (72 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Inverter%20Battery%20200AH.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_007",
+      "slug": "gw-inverter-tubular-250ah",
+      "product_name": "GW-INVERTER TUBULAR 250AH (72 Months)",
+      "series": "Goodwin Home High-Crank",
+      "category": "Battery Finder",
+      "technology": "Tall Tubular",
+      "voltage": "12V",
+      "capacity": "250Ah @ 20Hr Rate",
+      "dimensions_mm": "505 x 190 x 410 mm",
+      "filled_weight": "58.0 kg",
+      "terminal_layout": "L-Type",
+      "warranty": "72 Months",
+      "applications": [
+        "Home Inverter",
+        "Solar",
+        "UPS"
+      ],
+      "verified_selling_points": [
+        "Tall Tubular",
+        "Low Maintenance",
+        "Long Life"
+      ],
+      "verified_summary": "High capacity tall tubular battery for uninterrupted power supply in homes and offices.",
+      "source_url": "https://goodwinbatteries.in/products/gw-inverter-tubular-250ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-inverter-tubular-250ah/gw-inverter-tubular-250ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-inverter-tubular-250ah/gw-inverter-tubular-250ah_01.png",
+          "filename": "gw-inverter-tubular-250ah_01.png",
+          "width": 1316,
+          "height": 1165,
+          "mode": "RGBA",
+          "alt": "GW-INVERTER TUBULAR 250AH (72 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Inverter%20Battery%20250AH.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_008",
+      "slug": "gold-series-12v-12ah",
+      "product_name": "GOLD SERIES 12V 12AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "12Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "3.80 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 12V 12Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-12v-12ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-12ah/gold-series-12v-12ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-12ah/gold-series-12v-12ah_01.png",
+          "filename": "gold-series-12v-12ah_01.png",
+          "width": 1528,
+          "height": 1029,
+          "mode": "RGBA",
+          "alt": "GOLD SERIES 12V 12AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%2012v%2012ah/Gold%20series%206%201.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_009",
+      "slug": "gold-series-12v-15ah",
+      "product_name": "GOLD SERIES 12V 15AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "15Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "4.20 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 12V 15Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-12v-15ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-15ah/gold-series-12v-15ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-15ah/gold-series-12v-15ah_01.png",
+          "filename": "gold-series-12v-15ah_01.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGBA",
+          "alt": "GOLD SERIES 12V 15AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%2012v%2015ah/Gold%20series%207%201.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_010",
+      "slug": "gold-series-12v-17ah",
+      "product_name": "GOLD SERIES 12V 17AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "17Ah @ 20Hr Rate",
+      "dimensions_mm": "181 x 76 x 167 mm",
+      "filled_weight": "5.30 kg",
+      "terminal_layout": "Nut & Bolt",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 12V 17Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-12v-17ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-17ah/gold-series-12v-17ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-17ah/gold-series-12v-17ah_01.png",
+          "filename": "gold-series-12v-17ah_01.png",
+          "width": 1536,
+          "height": 1024,
+          "mode": "RGBA",
+          "alt": "GOLD SERIES 12V 17AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%2012v%2017ah/Gold%20series%208%201.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_011",
+      "slug": "gold-series-12v-7-2ah",
+      "product_name": "GOLD SERIES 12V 7.2AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "7.2Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "2.00 kg",
+      "terminal_layout": "F1 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 12V 7.2Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-12v-7-2ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-7-2ah/gold-series-12v-7-2ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-7-2ah/gold-series-12v-7-2ah_01.png",
+          "filename": "gold-series-12v-7-2ah_01.png",
+          "width": 1527,
+          "height": 1030,
+          "mode": "RGBA",
+          "alt": "GOLD SERIES 12V 7.2AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%2012v%207.2ah/Gold%20series%204%201.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_012",
+      "slug": "gold-series-12v-9ah",
+      "product_name": "GOLD SERIES 12V 9AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "9Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "2.60 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 12V 9Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-12v-9ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-9ah/gold-series-12v-9ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-12v-9ah/gold-series-12v-9ah_01.png",
+          "filename": "gold-series-12v-9ah_01.png",
+          "width": 1527,
+          "height": 1030,
+          "mode": "RGBA",
+          "alt": "GOLD SERIES 12V 9AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%2012v%209ah/Gold%20series%205%201.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_013",
+      "slug": "gold-series-6v-4-2ah",
+      "product_name": "GOLD SERIES 6V 4.2AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "6V",
+      "capacity": "4.2Ah @ 20Hr Rate",
+      "dimensions_mm": "70 x 47 x 101 mm",
+      "filled_weight": "0.90 kg",
+      "terminal_layout": "F1 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 6V 4.2Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-6v-4-2ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-6v-4-2ah/gold-series-6v-4-2ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-6v-4-2ah/gold-series-6v-4-2ah_01.png",
+          "filename": "gold-series-6v-4-2ah_01.png",
+          "width": 1527,
+          "height": 1030,
+          "mode": "RGB",
+          "alt": "GOLD SERIES 6V 4.2AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%206v%204.2ah/Gold%20series%202%201.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_014",
+      "slug": "gold-series-6v-4-5ah",
+      "product_name": "GOLD SERIES 6V 4.5AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "6V",
+      "capacity": "4.5Ah @ 20Hr Rate",
+      "dimensions_mm": "70 x 47 x 101 mm",
+      "filled_weight": "0.95 kg",
+      "terminal_layout": "F1 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "General Purpose"
+      ],
+      "verified_selling_points": [
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "Premium 6V 4.5Ah battery by Goodwin.",
+      "source_url": "https://goodwinbatteries.in/products/gold-series-6v-4-5ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-6v-4-5ah/gold-series-6v-4-5ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gold-series-6v-4-5ah/gold-series-6v-4-5ah_01.png",
+          "filename": "gold-series-6v-4-5ah_01.png",
+          "width": 1527,
+          "height": 1030,
+          "mode": "RGBA",
+          "alt": "GOLD SERIES 6V 4.5AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/gold%20series%206v%204.5ah/Gold%20series%203.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_015",
+      "slug": "gw-12smf8-ups",
+      "product_name": "GW-12SMF8-UPS (12 Months)",
+      "series": "Goodwin Industrial High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "8Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "2.10 kg",
+      "terminal_layout": "F1 / F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "UPS & Inverters",
+        "Emergency Lighting",
+        "Security Systems"
+      ],
+      "verified_selling_points": [
+        "Deep Cycle",
+        "Sealed",
+        "Standby Use"
+      ],
+      "verified_summary": "Highly reliable VRLA battery for UPS and backup power applications.",
+      "source_url": "https://goodwinbatteries.in/products/gw-12smf8-ups",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-12smf8-ups/gw-12smf8-ups_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-12smf8-ups/gw-12smf8-ups_01.png",
+          "filename": "gw-12smf8-ups_01.png",
+          "width": 6000,
+          "height": 4970,
+          "mode": "RGBA",
+          "alt": "GW-12SMF8-UPS (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/vrla%2012v%208ah/vrla%2012v%208ah%20png.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_016",
+      "slug": "gw-4smf5",
+      "product_name": "GW-4SMF5 (6 Months)",
+      "series": "Goodwin Industrial High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "4V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "47 x 47 x 101 mm",
+      "filled_weight": "0.45 kg",
+      "terminal_layout": "Wire Leads / Solder Tabs",
+      "warranty": "6 Months",
+      "applications": [
+        "Torch & Emergency Lights",
+        "Toys",
+        "Scales"
+      ],
+      "verified_selling_points": [
+        "Lightweight",
+        "Constant Voltage",
+        "VRLA"
+      ],
+      "verified_summary": "Compact SMF battery optimized for portable lighting and small electronics.",
+      "source_url": "https://goodwinbatteries.in/products/gw-4smf5",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-4smf5/gw-4smf5_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-4smf5/gw-4smf5_01.png",
+          "filename": "gw-4smf5_01.png",
+          "width": 2212,
+          "height": 2737,
+          "mode": "RGBA",
+          "alt": "GW-4SMF5 (6 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/Vrla%204v5ah/Black%20Battery%2004%20FRONT.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_017",
+      "slug": "gw-4v7ah-vrla",
+      "product_name": "GW-4V7AH-VRLA (6 Months)",
+      "series": "Goodwin Industrial High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "4V",
+      "capacity": "7Ah @ 20Hr Rate",
+      "dimensions_mm": "47 x 47 x 101 mm",
+      "filled_weight": "0.65 kg",
+      "terminal_layout": "F1 Faston",
+      "warranty": "6 Months",
+      "applications": [
+        "Scales & Emergency Lights",
+        "Medical Equipment"
+      ],
+      "verified_selling_points": [
+        "Eco Friendly",
+        "Recycle",
+        "High Performance"
+      ],
+      "verified_summary": "Reliable power for electronic weighing scales and emergency lamps.",
+      "source_url": "https://goodwinbatteries.in/products/gw-4v7ah-vrla",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-4v7ah-vrla/gw-4v7ah-vrla_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-4v7ah-vrla/gw-4v7ah-vrla_01.png",
+          "filename": "gw-4v7ah-vrla_01.png",
+          "width": 2264,
+          "height": 3291,
+          "mode": "RGBA",
+          "alt": "GW-4V7AH-VRLA (6 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/Vrla%204v7ah/Black%20Battery%2001%20FRONT.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_018",
+      "slug": "gw-6v5ah",
+      "product_name": "GW-6V5AH (6 Months)",
+      "series": "Goodwin Industrial High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "6V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "70 x 47 x 101 mm",
+      "filled_weight": "0.75 kg",
+      "terminal_layout": "F1 Faston",
+      "warranty": "6 Months",
+      "applications": [
+        "Toys & Medical Devices"
+      ],
+      "verified_selling_points": [
+        "Safe",
+        "Leak Proof",
+        "Deep Cycle"
+      ],
+      "verified_summary": "Deep discharge capable SMF battery for ride-on toys and medical equipment.",
+      "source_url": "https://goodwinbatteries.in/products/gw-6v5ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-6v5ah/gw-6v5ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-6v5ah/gw-6v5ah_01.png",
+          "filename": "gw-6v5ah_01.png",
+          "width": 3858,
+          "height": 3713,
+          "mode": "RGBA",
+          "alt": "GW-6V5AH (6 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/Vrla%206v5ah/Black%20Battery%2003%20FRONT.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_019",
+      "slug": "gw-gold-14ah",
+      "product_name": "GW-GOLD 14AH (12 Months)",
+      "series": "Goodwin Gold High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "14Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "3.80 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "E-Bikes",
+        "Agricultural & Sprayers"
+      ],
+      "verified_selling_points": [
+        "Gold Series Durability",
+        "VRLA Technology",
+        "Deep Discharge Recovery"
+      ],
+      "verified_summary": "Premium Gold Series 12V 14Ah VRLA battery engineered for E-Bikes and Agricultural Sprayers.",
+      "source_url": "https://goodwinbatteries.in/products/gw-gold-14ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-gold-14ah/gw-gold-14ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-gold-14ah/gw-gold-14ah_01.png",
+          "filename": "gw-gold-14ah_01.png",
+          "width": 1654,
+          "height": 1116,
+          "mode": "RGBA",
+          "alt": "GW-GOLD 14AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/Gold%20Series%2012v14ah/Gold%20Series.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_020",
+      "slug": "gw-lithium-agro-14ah",
+      "product_name": "GW-LITHIUM-AGRO-14AH (12 Months)",
+      "series": "Goodwin Lithium High-Crank",
+      "category": "Battery Finder",
+      "technology": "Lithium-Ion (LiFePO4)",
+      "voltage": "12V",
+      "capacity": "14Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "1.30 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "Agricultural & Sprayers",
+        "Solar"
+      ],
+      "verified_selling_points": [
+        "Lightweight",
+        "Long Cycle Life",
+        "Fast Charging"
+      ],
+      "verified_summary": "Ultra lightweight, high life-cycle lithium battery designed for agricultural sprayers.",
+      "source_url": "https://goodwinbatteries.in/products/gw-lithium-agro-14ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-lithium-agro-14ah/gw-lithium-agro-14ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-lithium-agro-14ah/gw-lithium-agro-14ah_01.png",
+          "filename": "gw-lithium-agro-14ah_01.png",
+          "width": 3908,
+          "height": 2739,
+          "mode": "RGBA",
+          "alt": "GW-LITHIUM-AGRO-14AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/goodwin-lithium-agro-12v-14ah.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_021",
+      "slug": "gw-lithium-ups-8ah",
+      "product_name": "GW-LITHIUM-UPS-8AH (12 Months)",
+      "series": "Goodwin Lithium High-Crank",
+      "category": "Battery Finder",
+      "technology": "Lithium-Ion (LiFePO4)",
+      "voltage": "12V",
+      "capacity": "8Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "0.95 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "12 Months",
+      "applications": [
+        "UPS & Inverters"
+      ],
+      "verified_selling_points": [
+        "Drop-in Replacement",
+        "BMS Protected",
+        "Extended Life"
+      ],
+      "verified_summary": "Premium lithium drop-in replacement for standard 12V 7Ah/8Ah lead acid UPS batteries.",
+      "source_url": "https://goodwinbatteries.in/products/gw-lithium-ups-8ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-lithium-ups-8ah/gw-lithium-ups-8ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-lithium-ups-8ah/gw-lithium-ups-8ah_01.png",
+          "filename": "gw-lithium-ups-8ah_01.png",
+          "width": 6000,
+          "height": 4970,
+          "mode": "RGBA",
+          "alt": "GW-LITHIUM-UPS-8AH (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/LI-ion%2012v8ah/Black%20Battery%2005%20%20LI.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_022",
+      "slug": "gw-tz4lb-12m",
+      "product_name": "GW-TZ4LB (12 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "4Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 85 mm",
+      "filled_weight": "1.45 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "12 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "Vibration Resistant",
+        "Zero Maintenance",
+        "High Cranking Power"
+      ],
+      "verified_summary": "Reliable starting power designed for Indian riding conditions.",
+      "source_url": "https://goodwinbatteries.in/products/gw-tz4lb-12m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb-12m/gw-tz4lb-12m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb-12m/gw-tz4lb-12m_01.png",
+          "filename": "gw-tz4lb-12m_01.png",
+          "width": 3498,
+          "height": 2764,
+          "mode": "RGBA",
+          "alt": "GW-TZ4LB (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2012%20Months/TZ4LB__Green%2012M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb-12m/gw-tz4lb-12m_02.png",
+          "filename": "gw-tz4lb-12m_02.png",
+          "width": 6000,
+          "height": 4970,
+          "mode": "RGBA",
+          "alt": "Gallery view 1",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2012%20Months/TZ4LB%20Side_GREEN%2012M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_023",
+      "slug": "gw-tz4lb-18m",
+      "product_name": "GW-TZ4LB (18 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "4Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 85 mm",
+      "filled_weight": "1.45 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "18 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "Vibration Resistant",
+        "Zero Maintenance",
+        "High Cranking Power"
+      ],
+      "verified_summary": "Reliable starting power designed for Indian riding conditions.",
+      "source_url": "https://goodwinbatteries.in/products/gw-tz4lb-18m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb-18m/gw-tz4lb-18m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb-18m/gw-tz4lb-18m_01.png",
+          "filename": "gw-tz4lb-18m_01.png",
+          "width": 3498,
+          "height": 2764,
+          "mode": "RGBA",
+          "alt": "GW-TZ4LB (18 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2018%20Months/TZ4LB__Green%2018M.png"
+        },
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb-18m/gw-tz4lb-18m_02.png",
+          "filename": "gw-tz4lb-18m_02.png",
+          "width": 6000,
+          "height": 4970,
+          "mode": "RGBA",
+          "alt": "Gallery view 1",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2018%20Months/TZ4LB%20Side_GREEN%2018M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_024",
+      "slug": "gw-tz5lb-12m",
+      "product_name": "GW-TZ5LB (12 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 105 mm",
+      "filled_weight": "1.75 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "12 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "High Capacity",
+        "Electronic Ready",
+        "Weather Proof"
+      ],
+      "verified_summary": "Advanced power delivery for modern two wheelers with extra electronics.",
+      "source_url": "https://goodwinbatteries.in/products/gw-tz5lb-12m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb-12m/gw-tz5lb-12m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb-12m/gw-tz5lb-12m_01.png",
+          "filename": "gw-tz5lb-12m_01.png",
+          "width": 4096,
+          "height": 3334,
+          "mode": "RGBA",
+          "alt": "GW-TZ5LB (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2012%20Months/TZ5LB%20GREEN%2012M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_025",
+      "slug": "gw-tz5lb-18m",
+      "product_name": "GW-TZ5LB (18 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 105 mm",
+      "filled_weight": "1.75 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "18 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "High Capacity",
+        "Electronic Ready",
+        "Weather Proof"
+      ],
+      "verified_summary": "Advanced power delivery for modern two wheelers with extra electronics.",
+      "source_url": "https://goodwinbatteries.in/products/gw-tz5lb-18m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb-18m/gw-tz5lb-18m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz5lb-18m/gw-tz5lb-18m_01.png",
+          "filename": "gw-tz5lb-18m_01.png",
+          "width": 4096,
+          "height": 3334,
+          "mode": "RGBA",
+          "alt": "GW-TZ5LB (18 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2018%20Months/TZ5LB%20GREEN%2018M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_026",
+      "slug": "gw-vrla-agro-14ah",
+      "product_name": "GW-VRLA-AGRO-14AH (6 Months)",
+      "series": "Goodwin Industrial High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / VRLA",
+      "voltage": "12V",
+      "capacity": "14Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "3.80 kg",
+      "terminal_layout": "F2 Faston",
+      "warranty": "6 Months",
+      "applications": [
+        "Agricultural & Sprayers"
+      ],
+      "verified_selling_points": [
+        "Heavy Duty",
+        "Cyclic Use",
+        "Robust Case"
+      ],
+      "verified_summary": "Heavy duty VRLA battery optimized for continuous cyclic use in agricultural sprayers.",
+      "source_url": "https://goodwinbatteries.in/products/gw-vrla-agro-14ah",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-vrla-agro-14ah/gw-vrla-agro-14ah_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-vrla-agro-14ah/gw-vrla-agro-14ah_01.png",
+          "filename": "gw-vrla-agro-14ah_01.png",
+          "width": 3908,
+          "height": 2739,
+          "mode": "RGBA",
+          "alt": "GW-VRLA-AGRO-14AH (6 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20mockups/Vrla%2012v14ah/Black%20Battery%2002%20FRONT.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_027",
+      "slug": "gw-xl2-5lc-12m",
+      "product_name": "GW-XL2.5LC (12 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "2.5Ah @ 20Hr Rate",
+      "dimensions_mm": "80 x 70 x 105 mm",
+      "filled_weight": "0.95 kg",
+      "terminal_layout": "Left Positive (+)",
+      "warranty": "12 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle",
+        "Kick Start"
+      ],
+      "verified_selling_points": [
+        "Compact Design",
+        "Rapid Charge",
+        "Durable"
+      ],
+      "verified_summary": "Compact and powerful battery optimized for kick-start and basic electricals.",
+      "source_url": "https://goodwinbatteries.in/products/gw-xl2-5lc-12m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc-12m/gw-xl2-5lc-12m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc-12m/gw-xl2-5lc-12m_01.png",
+          "filename": "gw-xl2-5lc-12m_01.png",
+          "width": 5739,
+          "height": 4412,
+          "mode": "RGBA",
+          "alt": "GW-XL2.5LC (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2012%20Months/XL2.5LC%20GREEN%2012M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_028",
+      "slug": "gw-xl2-5lc-18m",
+      "product_name": "GW-XL2.5LC (18 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "2.5Ah @ 20Hr Rate",
+      "dimensions_mm": "80 x 70 x 105 mm",
+      "filled_weight": "0.95 kg",
+      "terminal_layout": "Left Positive (+)",
+      "warranty": "18 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle",
+        "Kick Start"
+      ],
+      "verified_selling_points": [
+        "Compact Design",
+        "Rapid Charge",
+        "Durable"
+      ],
+      "verified_summary": "Compact and powerful battery optimized for kick-start and basic electricals.",
+      "source_url": "https://goodwinbatteries.in/products/gw-xl2-5lc-18m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc-18m/gw-xl2-5lc-18m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl2-5lc-18m/gw-xl2-5lc-18m_01.png",
+          "filename": "gw-xl2-5lc-18m_01.png",
+          "width": 5739,
+          "height": 4412,
+          "mode": "RGBA",
+          "alt": "GW-XL2.5LC (18 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2018%20Months/XL2.5LC%20GREEN%2018M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_029",
+      "slug": "gw-xl5lb-12m",
+      "product_name": "GW-XL5LB (12 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "120 x 60 x 130 mm",
+      "filled_weight": "1.80 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "12 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "Spill Proof",
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "High performance battery providing quick and consistent starts.",
+      "source_url": "https://goodwinbatteries.in/products/gw-xl5lb-12m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb-12m/gw-xl5lb-12m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb-12m/gw-xl5lb-12m_01.png",
+          "filename": "gw-xl5lb-12m_01.png",
+          "width": 3792,
+          "height": 3892,
+          "mode": "RGBA",
+          "alt": "GW-XL5LB (12 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2012%20Months/XL5LB__BLACK%20GREEN%2012M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    },
+    {
+      "sku_id": "SKU_030",
+      "slug": "gw-xl5lb-18m",
+      "product_name": "GW-XL5LB (18 Months)",
+      "series": "Goodwin SMF High-Crank",
+      "category": "Battery Finder",
+      "technology": "SMF / Maintenance Free",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "120 x 60 x 130 mm",
+      "filled_weight": "1.80 kg",
+      "terminal_layout": "Right Positive (+)",
+      "warranty": "18 Months",
+      "applications": [
+        "Two Wheeler",
+        "Motorcycle"
+      ],
+      "verified_selling_points": [
+        "Spill Proof",
+        "High Performance",
+        "Long Life"
+      ],
+      "verified_summary": "High performance battery providing quick and consistent starts.",
+      "source_url": "https://goodwinbatteries.in/products/gw-xl5lb-18m",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "primary_image": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb-18m/gw-xl5lb-18m_01.png",
+      "local_images": [
+        {
+          "path": "GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb-18m/gw-xl5lb-18m_01.png",
+          "filename": "gw-xl5lb-18m_01.png",
+          "width": 3792,
+          "height": 3892,
+          "mode": "RGBA",
+          "alt": "GW-XL5LB (18 Months)",
+          "source_url": "https://goodwinbatteries.in/assets/products/Goodwin%20Batteries/Goodwin%20Battery%20Mockup_2026%2018%20Months/XL5LB__BLACK%20GREEN%2018M.png"
+        }
+      ],
+      "missing_core_specs": [],
+      "approval_flags": [
+        "Amazon ASIN (not yet provided / not live on amazon.in)",
+        "Warranty Free-Replacement vs. Pro-Rata Split (needed if showing split chart)",
+        "Exact CCA (Cold Cranking Amps) value (not listed on product page)",
+        "BIS Certificate Number / Formal Certification Proof (required before displaying BIS/ISO badge on Amazon)"
+      ],
+      "ready_for_creative_production": true,
+      "creative_status": "QUEUED_VERIFIED"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GOODWIN BATTERIES — Amazon Creative Production Studio</title>
+<style>
+  :root {
+    --bg: #05080F; --navy: #071426; --panel: #0B1F3A; --royal: #0F3D91;
+    --electric: #1E88FF; --cyan: #38BDF8; --silver: #CBD5E1; --muted: #94A3B8;
+    --border: rgba(203,213,225,0.16); --ok: #22C55E; --warn: #F59E0B; --err: #EF4444;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif;
+    background: radial-gradient(circle at top right, #0F3D91 0%, #071426 35%, #05080F 100%);
+    color: #F8FAFC; min-height: 100vh; padding: 28px 36px 64px;
+  }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+    padding-bottom: 22px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+  }
+  .brand-lockup { display: flex; align-items: center; gap: 18px; }
+  .logo-box { background: #FFF; padding: 8px 16px; border-radius: 10px; }
+  .logo-box img { height: 34px; display: block; }
+  .title h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
+  .title p { font-size: 13px; color: var(--cyan); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 2px; font-weight: 700; }
+  .meta { text-align: right; font-size: 13px; color: var(--muted); }
+  .meta b { color: #FFF; }
+
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; margin-bottom: 28px; }
+  .kpi {
+    background: rgba(11,31,58,0.75); border: 1px solid var(--border); border-radius: 16px;
+    padding: 18px 20px; border-top: 3px solid var(--electric);
+  }
+  .kpi .val { font-size: 32px; font-weight: 900; color: #FFF; margin-top: 6px; }
+  .kpi .lbl { font-size: 11px; font-weight: 700; color: var(--silver); letter-spacing: 0.12em; text-transform: uppercase; }
+  .kpi.ok { border-top-color: var(--ok); }
+  .kpi.warn { border-top-color: var(--warn); }
+  .kpi.err { border-top-color: var(--err); }
+
+  .alerts { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; margin-bottom: 30px; }
+  .alert {
+    background: rgba(15,23,42,0.85); border: 1px solid rgba(245,158,11,0.35); border-left: 4px solid var(--warn);
+    border-radius: 12px; padding: 14px 16px;
+  }
+  .alert.HIGH { border-left-color: var(--err); border-color: rgba(239,68,68,0.4); }
+  .alert .sev { font-size: 11px; font-weight: 800; letter-spacing: 0.12em; color: var(--warn); }
+  .alert.HIGH .sev { color: #FCA5A5; }
+  .alert h4 { font-size: 14px; margin: 4px 0; }
+  .alert p { font-size: 12px; color: var(--silver); line-height: 1.4; }
+
+  .tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; align-items: center; }
+  .tab {
+    background: rgba(11,31,58,0.8); color: var(--silver); border: 1px solid var(--border);
+    padding: 9px 16px; border-radius: 999px; cursor: pointer; font-size: 13px; font-weight: 700;
+    transition: all 0.15s;
+  }
+  .tab.active, .tab:hover { background: var(--royal); color: #FFF; border-color: var(--cyan); }
+
+  .section-head { display: flex; justify-content: space-between; align-items: center; margin: 28px 0 14px; }
+  .section-head h2 { font-size: 18px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+  .section-head span { font-size: 13px; color: var(--muted); }
+
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+  .card {
+    background: rgba(11,31,58,0.82); border: 1px solid var(--border); border-radius: 18px;
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .thumb-wrap {
+    position: relative; background: #020617; height: 220px; display: flex; align-items: center; justify-content: center;
+    cursor: zoom-in; overflow: hidden;
+  }
+  .thumb-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .badge {
+    position: absolute; top: 10px; left: 10px; padding: 4px 10px; border-radius: 999px;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .badge.Pending { background: rgba(245,158,11,0.92); color: #05080F; }
+  .badge.Approved { background: rgba(34,197,94,0.92); color: #05080F; }
+  .badge.Rejected { background: rgba(239,68,68,0.92); color: #FFF; }
+  .score-pill {
+    position: absolute; top: 10px; right: 10px; background: rgba(5,8,15,0.88);
+    border: 1px solid var(--cyan); color: var(--cyan); padding: 4px 10px; border-radius: 999px;
+    font-size: 12px; font-weight: 800;
+  }
+  .card-body { padding: 16px 18px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+  .card-title { font-size: 15px; font-weight: 800; color: #FFF; }
+  .card-meta { font-size: 12px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; }
+  .score-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11px; color: var(--silver); }
+  .actions { display: flex; gap: 8px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); }
+  .btn {
+    flex: 1; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border);
+    background: rgba(15,23,42,0.9); color: #FFF; font-size: 12px; font-weight: 700; cursor: pointer; text-align: center; text-decoration: none;
+  }
+  .btn.approve:hover { background: var(--ok); color: #05080F; border-color: var(--ok); }
+  .btn.reject:hover { background: var(--err); color: #FFF; border-color: var(--err); }
+  .btn.dl { background: rgba(15,61,145,0.65); border-color: rgba(56,189,248,0.45); }
+  .btn.dl:hover { background: var(--electric); }
+  .rev-list { font-size: 11px; color: var(--muted); background: rgba(5,8,15,0.55); padding: 8px 10px; border-radius: 8px; max-height: 76px; overflow-y: auto; }
+
+  table { width: 100%; border-collapse: collapse; background: rgba(11,31,58,0.75); border-radius: 16px; overflow: hidden; border: 1px solid var(--border); }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; }
+  th { background: rgba(7,20,38,0.95); color: var(--cyan); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .prog { width: 96px; height: 8px; background: rgba(255,255,255,0.12); border-radius: 99px; overflow: hidden; display: inline-block; vertical-align: middle; margin-right: 8px; }
+  .prog > i { display: block; height: 100%; background: linear-gradient(90deg, var(--electric), var(--cyan)); }
+  .asin-input {
+    background: rgba(5,8,15,0.85); color: #FFF; border: 1px solid var(--border); border-radius: 8px;
+    padding: 5px 8px; font-size: 12px; width: 145px;
+  }
+  .save-mini { background: var(--royal); color: #FFF; border: none; border-radius: 8px; padding: 6px 10px; font-size: 11px; font-weight: 700; cursor: pointer; margin-left: 6px; }
+
+  .modal {
+    position: fixed; inset: 0; background: rgba(2,6,23,0.92); display: none; align-items: center; justify-content: center; z-index: 99; padding: 28px;
+  }
+  .modal.open { display: flex; }
+  .modal-inner { max-width: 92vw; max-height: 92vh; text-align: center; }
+  .modal-inner img { max-width: 88vw; max-height: 80vh; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,0.8); }
+  .modal-cap { margin-top: 12px; color: var(--silver); font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand-lockup">
+      <div class="logo-box"><img src="/files/01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png" alt="Goodwin Batteries"></div>
+      <div class="title">
+        <h1>GOODWIN AMAZON CREATIVE STUDIO</h1>
+        <p>Live Production Dashboard · Connected to Project Files</p>
+      </div>
+    </div>
+    <div class="meta">
+      <div>Brand Site: <b>goodwinbatteries.in</b> · Marketplace: <b>Amazon India</b></div>
+      <div id="updatedAt">Syncing...</div>
+    </div>
+  </div>
+
+  <div class="kpi-grid" id="kpiGrid"></div>
+
+  <div class="section-head">
+    <h2>Missing Asset &amp; Client Approval Notifications</h2>
+    <span>Zero-Fabrication Guardrails Active</span>
+  </div>
+  <div class="alerts" id="alertsBox"></div>
+
+  <div class="section-head">
+    <h2>Creative Preview Gallery &amp; Live Approval Queue</h2>
+    <span id="galleryCount"></span>
+  </div>
+  <div class="tabs" id="filterTabs"></div>
+  <div class="gallery" id="galleryGrid"></div>
+
+  <div class="section-head" style="margin-top:42px;">
+    <h2>Master SKU Completion Tracker (Editable Amazon ASINs)</h2>
+    <span>Edits persist directly to <code>02_PRODUCT_DATABASE/SKU_Master/sku_database.json</code></span>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>SKU ID</th><th>Product Name</th><th>Category</th><th>Specs</th><th>Warranty</th>
+        <th>Listing</th><th>A+</th><th>Completion</th><th>Amazon ASIN</th>
+      </tr>
+    </thead>
+    <tbody id="skuTableBody"></tbody>
+  </table>
+
+  <div class="modal" id="lightbox" onclick="this.classList.remove('open')">
+    <div class="modal-inner">
+      <img id="lbImg" src="">
+      <div class="modal-cap" id="lbCap"></div>
+    </div>
+  </div>
+
+<script>
+let STATE = null;
+let ACTIVE_FILTER = 'ALL';
+
+async function loadState() {
+  const res = await fetch('/api/state');
+  STATE = await res.json();
+  renderAll();
+}
+
+function renderAll() {
+  const s = STATE.summary;
+  document.getElementById('updatedAt').innerHTML = `Last Synced: <b>${STATE.updated_at}</b>`;
+
+  const kpis = [
+    ['Total SKUs Audited', s.total_skus, ''],
+    ['Ready for Production', s.products_ready, 'ok'],
+    ['Brand Store Modules', s.brand_store_completed, 'ok'],
+    ['Listing Images', s.listing_images_generated, 'ok'],
+    ['A+ Content Modules', s.aplus_modules_completed, 'ok'],
+    ['Final Exports', s.final_exports, ''],
+    ['Avg Quality Score', s.avg_quality_score + '/100', 'ok'],
+    ['Pending Approvals', s.pending_approvals, 'warn'],
+    ['Approved', s.approved_creatives, 'ok'],
+    ['Compliance Failures', s.compliance_failures, s.compliance_failures > 0 ? 'err' : 'ok'],
+  ];
+  document.getElementById('kpiGrid').innerHTML = kpis.map(([l,v,cls]) =>
+    `<div class="kpi ${cls}"><div class="lbl">${l}</div><div class="val">${v}</div></div>`
+  ).join('');
+
+  document.getElementById('alertsBox').innerHTML = STATE.missing_assets_notifications.map(a =>
+    `<div class="alert ${a.severity}"><div class="sev">${a.severity} PRIORITY</div><h4>${a.item}</h4><p>${a.detail}</p></div>`
+  ).join('');
+
+  const filters = ['ALL','Amazon_Store','Listing_Images','A_Plus_Content','Pending','Approved','Rejected'];
+  document.getElementById('filterTabs').innerHTML = filters.map(f =>
+    `<button class="tab ${ACTIVE_FILTER===f?'active':''}" onclick="setFilter('${f}')">${f.replace(/_/g,' ')}</button>`
+  ).join('');
+
+  const list = STATE.creatives.filter(c => {
+    if (ACTIVE_FILTER === 'ALL') return true;
+    if (['Pending','Approved','Rejected'].includes(ACTIVE_FILTER)) return c.approval_status === ACTIVE_FILTER;
+    return c.group === ACTIVE_FILTER;
+  });
+  document.getElementById('galleryCount').textContent = `Showing ${list.length} of ${STATE.creatives.length} creatives`;
+
+  document.getElementById('galleryGrid').innerHTML = list.map(c => `
+    <div class="card">
+      <div class="thumb-wrap" onclick="openLightbox('/files/${c.rel_path}', '${c.filename} — ${c.dimensions} — Score ${c.total_score}/100')">
+        <img src="/files/${c.rel_path}?t=${Date.now()}" loading="lazy" alt="${c.label}">
+        <span class="badge ${c.approval_status}">${c.approval_status}</span>
+        <span class="score-pill">${c.total_score}/100 · ${c.grade}</span>
+      </div>
+      <div class="card-body">
+        <div class="card-title">${c.label}</div>
+        <div class="card-meta">
+          <span>${c.filename}</span><span>•</span><span>${c.dimensions}</span><span>•</span><span>${c.size_kb} KB</span>
+          <span>•</span><span style="color:${c.compliance_passed?'#22C55E':'#EF4444'}">${c.compliance_passed?'Compliance PASS':'FAIL'}</span>
+        </div>
+        <div class="score-bars">
+          <div>Product Accuracy: <b>${c.scores.product_accuracy}/25</b></div>
+          <div>Visual Quality: <b>${c.scores.visual_quality}/20</b></div>
+          <div>Brand Match: <b>${c.scores.brand_consistency}/15</b></div>
+          <div>Compliance: <b>${c.scores.amazon_compliance}/15</b></div>
+          <div>Conversion: <b>${c.scores.conversion_communication}/15</b></div>
+          <div>Type/Layout: <b>${c.scores.typography_layout}/10</b></div>
+        </div>
+        <div class="rev-list">
+          ${c.revision_history.map(r => `<div><b>${r.version}</b> (${r.timestamp}): ${r.note}</div>`).join('')}
+        </div>
+        <div class="actions">
+          <button class="btn approve" onclick="setApproval('${c.id}','Approved')">Approve</button>
+          <button class="btn reject" onclick="setApproval('${c.id}','Rejected')">Reject</button>
+          <a class="btn dl" href="/files/${c.rel_path}?download=1">Download</a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+
+  document.getElementById('skuTableBody').innerHTML = STATE.skus.map(s => `
+    <tr>
+      <td><b>${s.sku_id}</b></td>
+      <td>${s.product_name}</td>
+      <td>${s.category}</td>
+      <td>${s.voltage} · ${s.capacity} · ${s.dimensions_mm}</td>
+      <td>${s.warranty}</td>
+      <td>${s.listing_done}/9</td>
+      <td>${s.aplus_done}/7</td>
+      <td><span class="prog"><i style="width:${s.completion_pct}%"></i></span>${s.completion_pct}%</td>
+      <td>
+        <input class="asin-input" id="asin_${s.sku_id}" value="${s.amazon_asin === 'PENDING_CLIENT_INPUT' ? '' : s.amazon_asin}" placeholder="Enter ASIN...">
+        <button class="save-mini" onclick="saveAsin('${s.sku_id}')">Save</button>
+      </td>
+    </tr>
+  `).join('');
+}
+
+function setFilter(f) { ACTIVE_FILTER = f; renderAll(); }
+function openLightbox(src, cap) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lbCap').textContent = cap;
+  document.getElementById('lightbox').classList.add('open');
+}
+async function setApproval(id, status) {
+  const note = status === 'Rejected' ? (prompt('Optional revision note for rejection:') || 'Marked for revision.') : 'Approved via Creative Studio Dashboard.';
+  await fetch('/api/approval', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({id, status, note})
+  });
+  await loadState();
+}
+async function saveAsin(sku_id) {
+  const val = document.getElementById('asin_' + sku_id).value;
+  await fetch('/api/sku-asin', {
+    method: 'POST', headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({sku_id, amazon_asin: val})
+  });
+  await loadState();
+}
+
+loadState();
+</script>
+</body>
+</html>

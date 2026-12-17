@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; height: 100%; overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+}
+.logo-pill {
+  display: inline-flex; align-items: center;
+  background: rgba(255,255,255,0.95);
+  border-radius: 14px;
+  padding: 12px 26px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.45), inset 0 0 0 1px rgba(255,255,255,0.8);
+}
+.logo-pill img { display: block; height: 54px; width: auto; object-fit: contain; }
+.kicker {
+  font-size: 22px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+  color: #38BDF8; display: inline-flex; align-items: center; gap: 14px;
+}
+.kicker::before {
+  content: ''; width: 42px; height: 3px; background: linear-gradient(90deg, #1E88FF, #38BDF8); display: inline-block;
+}
+.accent-bar {
+  width: 96px; height: 5px; border-radius: 3px;
+  background: linear-gradient(90deg, #0F3D91 0%, #1E88FF 60%, #38BDF8 100%);
+}
+.glass-card {
+  background: linear-gradient(180deg, rgba(11, 31, 58, 0.78) 0%, rgba(5, 12, 24, 0.88) 100%);
+  border: 1px solid rgba(203, 213, 225, 0.22);
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.spec-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(15, 61, 145, 0.48);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 21px; font-weight: 600; color: #E2E8F0; letter-spacing: 0.04em;
+}
+.floor-shadow {
+  position: absolute; border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.45) 45%, rgba(0,0,0,0) 75%);
+  filter: blur(8px);
+}
+
+body { width:3000px; height:600px; position:relative; background:#05080F; }
+</style></head><body>
+<div style="position:relative;width:3000px;height:600px;overflow:hidden;">
+  <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/templates/bg_hero_automotive_stage.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 68%;">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg, rgba(5,8,15,0.92) 0%, rgba(7,20,38,0.82) 48%, rgba(7,20,38,0.35) 75%, rgba(5,8,15,0.65) 100%);"></div>
+  <div style="position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#0F3D91,#1E88FF,#38BDF8,#0F3D91);"></div>
+
+  <!-- Left Content (Center-weighted safe zone starts at x=160) -->
+  <div style="position:absolute;left:160px;top:72px;width:1520px;">
+    <div style="display:flex;align-items:center;gap:28px;margin-bottom:28px;">
+      <div class="logo-pill" style="padding:10px 24px;border-radius:12px;">
+        <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png" style="height:48px;">
+      </div>
+      <div class="kicker" style="font-size:20px;">OFFICIAL BRAND STORE · INDIA</div>
+    </div>
+    <h1 style="font-size:88px;font-weight:900;letter-spacing:-0.02em;line-height:1.02;text-transform:uppercase;color:#FFFFFF;text-shadow:0 8px 30px rgba(0,0,0,0.6);">
+      YOUR TRUSTED <span style="color:#38BDF8;">POWER SOURCE.</span>
+    </h1>
+    <p style="margin-top:20px;font-size:32px;font-weight:500;color:#CBD5E1;letter-spacing:0.01em;">
+      Reliable Battery Solutions for Every Journey.
+    </p>
+    <div style="display:flex;gap:18px;margin-top:28px;">
+      <span class="spec-pill">Two-Wheeler VRLA</span>
+      <span class="spec-pill">Tall Tubular Inverter</span>
+      <span class="spec-pill">SMF &amp; Lithium Backup</span>
+    </div>
+  </div>
+
+  <!-- Right Hero Authentic Product Composition -->
+  <div style="position:absolute;right:150px;bottom:24px;width:1040px;height:550px;display:flex;align-items:flex-end;justify-content:center;">
+    <div class="floor-shadow" style="width:760px;height:80px;bottom:14px;left:140px;"></div>
+    <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-xl5lb/gw-xl5lb_side_48m.png" style="position:absolute;right:40px;bottom:68px;height:360px;opacity:0.92;filter:drop-shadow(0 22px 35px rgba(0,0,0,0.85)) brightness(0.92);">
+    <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/02_PRODUCT_DATABASE/Product_Images/gw-tz4lb/gw-tz4lb_side_48m.png" style="position:relative;z-index:2;height:465px;margin-right:175px;margin-bottom:14px;filter:drop-shadow(0 28px 42px rgba(0,0,0,0.92));">
+  </div>
+</div>
+</body></html>

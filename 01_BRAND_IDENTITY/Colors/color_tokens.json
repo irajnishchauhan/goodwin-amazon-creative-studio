@@ -1,0 +1,38 @@
+{
+  "brand": "GOODWIN BATTERIES",
+  "website": "https://goodwinbatteries.in/",
+  "tagline_primary": "Your Trusted Power Source.",
+  "tagline_secondary": "Power That Never Stops.",
+  "palette": {
+    "deep_navy": "#071426",
+    "midnight_navy": "#0B1F3A",
+    "royal_blue": "#0F3D91",
+    "electric_blue": "#1E88FF",
+    "cyan_pulse": "#38BDF8",
+    "obsidian_black": "#05080F",
+    "graphite_steel": "#1E293B",
+    "metallic_silver": "#CBD5E1",
+    "brushed_platinum": "#E2E8F0",
+    "pure_white": "#FFFFFF",
+    "surface_light": "#F8FAFC",
+    "goodwin_green_accent_product_only": "#22C55E"
+  },
+  "gradients": {
+    "hero_dark": "linear-gradient(135deg, #05080F 0%, #071426 48%, #0F3D91 100%)",
+    "electric_accent": "linear-gradient(90deg, #0F3D91 0%, #1E88FF 55%, #38BDF8 100%)",
+    "metallic_divider": "linear-gradient(90deg, rgba(203,213,225,0) 0%, #CBD5E1 50%, rgba(203,213,225,0) 100%)",
+    "studio_light_card": "linear-gradient(180deg, #FFFFFF 0%, #F1F5F9 100%)"
+  },
+  "typography": {
+    "display_font": "'Montserrat', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif",
+    "body_font": "'Inter', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif",
+    "mono_specs_font": "'SF Mono', 'Menlo', 'Roboto Mono', monospace"
+  },
+  "logo_rules": {
+    "primary_asset": "01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png",
+    "mark_asset": "01_BRAND_IDENTITY/Logo/Goodwin_Logo_Mark.png",
+    "clear_space_min_ratio": 0.5,
+    "allow_redesign": false,
+    "allow_aspect_distortion": false
+  }
+}

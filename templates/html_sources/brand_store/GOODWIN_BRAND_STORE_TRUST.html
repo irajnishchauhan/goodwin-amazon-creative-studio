@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 100%; height: 100%; overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+}
+.logo-pill {
+  display: inline-flex; align-items: center;
+  background: rgba(255,255,255,0.95);
+  border-radius: 14px;
+  padding: 12px 26px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.45), inset 0 0 0 1px rgba(255,255,255,0.8);
+}
+.logo-pill img { display: block; height: 54px; width: auto; object-fit: contain; }
+.kicker {
+  font-size: 22px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+  color: #38BDF8; display: inline-flex; align-items: center; gap: 14px;
+}
+.kicker::before {
+  content: ''; width: 42px; height: 3px; background: linear-gradient(90deg, #1E88FF, #38BDF8); display: inline-block;
+}
+.accent-bar {
+  width: 96px; height: 5px; border-radius: 3px;
+  background: linear-gradient(90deg, #0F3D91 0%, #1E88FF 60%, #38BDF8 100%);
+}
+.glass-card {
+  background: linear-gradient(180deg, rgba(11, 31, 58, 0.78) 0%, rgba(5, 12, 24, 0.88) 100%);
+  border: 1px solid rgba(203, 213, 225, 0.22);
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.spec-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(15, 61, 145, 0.48);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 21px; font-weight: 600; color: #E2E8F0; letter-spacing: 0.04em;
+}
+.floor-shadow {
+  position: absolute; border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.45) 45%, rgba(0,0,0,0) 75%);
+  filter: blur(8px);
+}
+
+body { width:3000px; height:1200px; position:relative; background:#05080F; }
+</style></head><body>
+<div style="position:relative;width:3000px;height:1200px;overflow:hidden;">
+  <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/templates/bg_indian_highway_motion.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,15,0.96) 0%,rgba(7,20,38,0.9) 55%,rgba(7,20,38,0.68) 100%);"></div>
+
+  <div style="position:relative;z-index:2;display:grid;grid-template-columns:1.15fr 0.85fr;gap:80px;padding:115px 140px;height:100%;align-items:center;">
+    <div>
+      <div class="logo-pill" style="margin-bottom:40px;">
+        <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/01_BRAND_IDENTITY/Logo/Goodwin_Logo_Full.png" style="height:56px;">
+      </div>
+      <div class="kicker" style="margin-bottom:24px;">TRUST &amp; COMMITMENT</div>
+      <h2 style="font-size:94px;font-weight:900;line-height:1.02;letter-spacing:-0.025em;text-transform:uppercase;">
+        BUILT FOR REAL<br><span style="color:#38BDF8;">INDIAN ROADS.</span>
+      </h2>
+      <div class="accent-bar" style="margin:36px 0;width:130px;"></div>
+      <p style="font-size:35px;line-height:1.46;color:#E2E8F0;max-width:1280px;margin-bottom:46px;">
+        Goodwin Batteries focuses on engineering consistency, transparent technical specifications, and dependable customer support—delivering factory-sealed automotive and backup power solutions you can count on every single day.
+      </p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+        <div class="glass-card" style="padding:28px 30px;">
+          <div style="font-size:20px;font-weight:800;color:#38BDF8;letter-spacing:0.12em;">VERIFIED SPECS</div>
+          <div style="font-size:24px;color:#FFFFFF;font-weight:700;margin-top:10px;">Clear Ah, Voltage &amp; Dimensions</div>
+        </div>
+        <div class="glass-card" style="padding:28px 30px;">
+          <div style="font-size:20px;font-weight:800;color:#38BDF8;letter-spacing:0.12em;">FACTORY SEALED</div>
+          <div style="font-size:24px;color:#FFFFFF;font-weight:700;margin-top:10px;">Leak-Tested VRLA &amp; Tubular Lines</div>
+        </div>
+        <div class="glass-card" style="padding:28px 30px;">
+          <div style="font-size:20px;font-weight:800;color:#38BDF8;letter-spacing:0.12em;">E-WARRANTY</div>
+          <div style="font-size:24px;color:#FFFFFF;font-weight:700;margin-top:10px;">Digital Serial Verification Support</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:28px;height:940px;justify-content:center;">
+      <div style="position:relative;height:460px;border-radius:24px;overflow:hidden;border:1px solid rgba(203,213,225,0.28);box-shadow:0 24px 60px rgba(0,0,0,0.6);">
+        <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/brand-assets/authentic-gallery/about-hero.jpg" style="width:100%;height:100%;object-fit:cover;">
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(5,8,15,0.92) 100%);"></div>
+        <div style="position:absolute;left:32px;bottom:26px;font-size:26px;font-weight:700;">Nationwide Channel Partner Network</div>
+      </div>
+      <div style="position:relative;height:420px;border-radius:24px;overflow:hidden;border:1px solid rgba(203,213,225,0.28);box-shadow:0 24px 60px rgba(0,0,0,0.6);">
+        <img src="file:///Users/rajnishsinghchauhan/Downloads/GCP%20Projects/GOODWIN-AMAZON-CREATIVE-STUDIO/brand-assets/authentic-gallery/two-wheelers.jpg" style="width:100%;height:100%;object-fit:cover;">
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,8,15,0.92) 100%);"></div>
+        <div style="position:absolute;left:32px;bottom:26px;font-size:26px;font-weight:700;">Tested Across Challenging Indian Terrains</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

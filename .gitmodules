@@ -1,0 +1,6 @@
+[submodule "research/instagram-agent-skill"]
+	path = research/instagram-agent-skill
+	url = https://github.com/Jakeschincariol/instagram-agent-skill.git
+[submodule "research/Amazon-Skills"]
+	path = research/Amazon-Skills
+	url = https://github.com/nexscope-ai/Amazon-Skills.git

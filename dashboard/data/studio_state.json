@@ -1,0 +1,1525 @@
+{
+  "updated_at": "2026-12-17 11:38:05",
+  "brand": "GOODWIN BATTERIES",
+  "website": "https://goodwinbatteries.in/",
+  "summary": {
+    "total_skus": 30,
+    "products_researched": 30,
+    "products_ready": 30,
+    "brand_store_completed": 11,
+    "listing_images_generated": 9,
+    "aplus_modules_completed": 7,
+    "pending_approvals": 27,
+    "approved_creatives": 0,
+    "rejected_creatives": 0,
+    "compliance_failures": 0,
+    "final_exports": 27,
+    "avg_quality_score": 97.1
+  },
+  "missing_assets_notifications": [
+    {
+      "severity": "HIGH",
+      "item": "Amazon India ASINs",
+      "detail": "No active Amazon.in ASINs mapped yet across the 30 audited Goodwin SKUs."
+    },
+    {
+      "severity": "MEDIUM",
+      "item": "48* Months Warranty Split",
+      "detail": "Confirm exact Free-Replacement vs. Pro-Rata split for two-wheeler 48M models before adding split charts."
+    },
+    {
+      "severity": "MEDIUM",
+      "item": "Four-Wheeler & Commercial SKUs",
+      "detail": "Website navigation lists Car/SUV & Commercial categories, but 0 active SKU pages exist yet on goodwinbatteries.in."
+    },
+    {
+      "severity": "LOW",
+      "item": "BIS License Numbers & Box Contents",
+      "detail": "Confirm exact BIS certification numbers and in-box accessories (bolts/warranty card) before live Amazon publishing."
+    }
+  ],
+  "skus": [
+    {
+      "sku_id": "SKU_001",
+      "slug": "gw-tz4lb",
+      "product_name": "GW-TZ4LB (48 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "4Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 85 mm",
+      "filled_weight": "1.45 kg",
+      "warranty": "48 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 9,
+      "aplus_done": 7,
+      "completion_pct": 100,
+      "status": "Pilot Ready for Review"
+    },
+    {
+      "sku_id": "SKU_002",
+      "slug": "gw-tz5lb",
+      "product_name": "GW-TZ5LB (48 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 105 mm",
+      "filled_weight": "1.75 kg",
+      "warranty": "48 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_003",
+      "slug": "gw-xl2-5lc",
+      "product_name": "GW-XL2.5LC (48 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "2.5Ah @ 20Hr Rate",
+      "dimensions_mm": "80 x 70 x 105 mm",
+      "filled_weight": "0.95 kg",
+      "warranty": "48 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_004",
+      "slug": "gw-xl5lb",
+      "product_name": "GW-XL5LB (48 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "120 x 60 x 130 mm",
+      "filled_weight": "1.80 kg",
+      "warranty": "48 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_005",
+      "slug": "gw-inverter-tubular",
+      "product_name": "GW-INVERTER TUBULAR 150AH (72 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "150Ah @ 20Hr Rate",
+      "dimensions_mm": "505 x 190 x 410 mm",
+      "filled_weight": "58.0 kg",
+      "warranty": "72 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_006",
+      "slug": "gw-inverter-tubular-200ah",
+      "product_name": "GW-INVERTER TUBULAR 200AH (72 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "200Ah @ 20Hr Rate",
+      "dimensions_mm": "505 x 190 x 410 mm",
+      "filled_weight": "58.0 kg",
+      "warranty": "72 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_007",
+      "slug": "gw-inverter-tubular-250ah",
+      "product_name": "GW-INVERTER TUBULAR 250AH (72 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "250Ah @ 20Hr Rate",
+      "dimensions_mm": "505 x 190 x 410 mm",
+      "filled_weight": "58.0 kg",
+      "warranty": "72 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_008",
+      "slug": "gold-series-12v-12ah",
+      "product_name": "GOLD SERIES 12V 12AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "12Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "3.80 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_009",
+      "slug": "gold-series-12v-15ah",
+      "product_name": "GOLD SERIES 12V 15AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "15Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "4.20 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_010",
+      "slug": "gold-series-12v-17ah",
+      "product_name": "GOLD SERIES 12V 17AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "17Ah @ 20Hr Rate",
+      "dimensions_mm": "181 x 76 x 167 mm",
+      "filled_weight": "5.30 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_011",
+      "slug": "gold-series-12v-7-2ah",
+      "product_name": "GOLD SERIES 12V 7.2AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "7.2Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "2.00 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_012",
+      "slug": "gold-series-12v-9ah",
+      "product_name": "GOLD SERIES 12V 9AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "9Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "2.60 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_013",
+      "slug": "gold-series-6v-4-2ah",
+      "product_name": "GOLD SERIES 6V 4.2AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "6V",
+      "capacity": "4.2Ah @ 20Hr Rate",
+      "dimensions_mm": "70 x 47 x 101 mm",
+      "filled_weight": "0.90 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_014",
+      "slug": "gold-series-6v-4-5ah",
+      "product_name": "GOLD SERIES 6V 4.5AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "6V",
+      "capacity": "4.5Ah @ 20Hr Rate",
+      "dimensions_mm": "70 x 47 x 101 mm",
+      "filled_weight": "0.95 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_015",
+      "slug": "gw-12smf8-ups",
+      "product_name": "GW-12SMF8-UPS (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "8Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "2.10 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_016",
+      "slug": "gw-4smf5",
+      "product_name": "GW-4SMF5 (6 Months)",
+      "category": "Battery Finder",
+      "voltage": "4V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "47 x 47 x 101 mm",
+      "filled_weight": "0.45 kg",
+      "warranty": "6 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_017",
+      "slug": "gw-4v7ah-vrla",
+      "product_name": "GW-4V7AH-VRLA (6 Months)",
+      "category": "Battery Finder",
+      "voltage": "4V",
+      "capacity": "7Ah @ 20Hr Rate",
+      "dimensions_mm": "47 x 47 x 101 mm",
+      "filled_weight": "0.65 kg",
+      "warranty": "6 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_018",
+      "slug": "gw-6v5ah",
+      "product_name": "GW-6V5AH (6 Months)",
+      "category": "Battery Finder",
+      "voltage": "6V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "70 x 47 x 101 mm",
+      "filled_weight": "0.75 kg",
+      "warranty": "6 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_019",
+      "slug": "gw-gold-14ah",
+      "product_name": "GW-GOLD 14AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "14Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "3.80 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_020",
+      "slug": "gw-lithium-agro-14ah",
+      "product_name": "GW-LITHIUM-AGRO-14AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "14Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "1.30 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_021",
+      "slug": "gw-lithium-ups-8ah",
+      "product_name": "GW-LITHIUM-UPS-8AH (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "8Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 65 x 94 mm",
+      "filled_weight": "0.95 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_022",
+      "slug": "gw-tz4lb-12m",
+      "product_name": "GW-TZ4LB (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "4Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 85 mm",
+      "filled_weight": "1.45 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_023",
+      "slug": "gw-tz4lb-18m",
+      "product_name": "GW-TZ4LB (18 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "4Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 85 mm",
+      "filled_weight": "1.45 kg",
+      "warranty": "18 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_024",
+      "slug": "gw-tz5lb-12m",
+      "product_name": "GW-TZ5LB (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 105 mm",
+      "filled_weight": "1.75 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_025",
+      "slug": "gw-tz5lb-18m",
+      "product_name": "GW-TZ5LB (18 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "113 x 70 x 105 mm",
+      "filled_weight": "1.75 kg",
+      "warranty": "18 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_026",
+      "slug": "gw-vrla-agro-14ah",
+      "product_name": "GW-VRLA-AGRO-14AH (6 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "14Ah @ 20Hr Rate",
+      "dimensions_mm": "151 x 98 x 95 mm",
+      "filled_weight": "3.80 kg",
+      "warranty": "6 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_027",
+      "slug": "gw-xl2-5lc-12m",
+      "product_name": "GW-XL2.5LC (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "2.5Ah @ 20Hr Rate",
+      "dimensions_mm": "80 x 70 x 105 mm",
+      "filled_weight": "0.95 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_028",
+      "slug": "gw-xl2-5lc-18m",
+      "product_name": "GW-XL2.5LC (18 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "2.5Ah @ 20Hr Rate",
+      "dimensions_mm": "80 x 70 x 105 mm",
+      "filled_weight": "0.95 kg",
+      "warranty": "18 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_029",
+      "slug": "gw-xl5lb-12m",
+      "product_name": "GW-XL5LB (12 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "120 x 60 x 130 mm",
+      "filled_weight": "1.80 kg",
+      "warranty": "12 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    },
+    {
+      "sku_id": "SKU_030",
+      "slug": "gw-xl5lb-18m",
+      "product_name": "GW-XL5LB (18 Months)",
+      "category": "Battery Finder",
+      "voltage": "12V",
+      "capacity": "5Ah @ 20Hr Rate",
+      "dimensions_mm": "120 x 60 x 130 mm",
+      "filled_weight": "1.80 kg",
+      "warranty": "18 Months",
+      "amazon_asin": "PENDING_CLIENT_INPUT",
+      "listing_done": 0,
+      "aplus_done": 0,
+      "completion_pct": 20,
+      "status": "Verified \u2014 Queued"
+    }
+  ],
+  "creatives": [
+    {
+      "id": "GOODWIN_BRAND_STORE_HERO_HEADER",
+      "filename": "GOODWIN_BRAND_STORE_HERO_HEADER.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_HERO_HEADER.jpg",
+      "group": "Amazon_Store",
+      "label": "Brand Store Header Banner",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x600",
+      "size_kb": 300.1,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x600 (expected 3000x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.29 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_BRAND_STORE_HERO",
+      "filename": "GOODWIN_BRAND_STORE_HERO.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_HERO.jpg",
+      "group": "Amazon_Store",
+      "label": "Brand Store Full Hero Banner",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x1200",
+      "size_kb": 546.0,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x1200 (expected 3000x1200) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.53 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_BRAND_STORE_INTRO",
+      "filename": "GOODWIN_BRAND_STORE_INTRO.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_INTRO.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 2: Brand Introduction",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x1200",
+      "size_kb": 624.6,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x1200 (expected 3000x1200) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.61 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_CAT_TWO_WHEELER",
+      "filename": "GOODWIN_CAT_TWO_WHEELER.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_CAT_TWO_WHEELER.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 3: Category Tile \u2014 Two-Wheeler",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "1500x1500",
+      "size_kb": 344.9,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1500x1500 (expected 1500x1500) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.34 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_CAT_INVERTER_TUBULAR",
+      "filename": "GOODWIN_CAT_INVERTER_TUBULAR.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_CAT_INVERTER_TUBULAR.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 3: Category Tile \u2014 Inverter Tubular",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "1500x1500",
+      "size_kb": 389.3,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1500x1500 (expected 1500x1500) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.38 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_CAT_VRLA_SMF",
+      "filename": "GOODWIN_CAT_VRLA_SMF.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_CAT_VRLA_SMF.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 3: Category Tile \u2014 VRLA & SMF",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "1500x1500",
+      "size_kb": 311.4,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1500x1500 (expected 1500x1500) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.30 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_CAT_LITHIUM_AGRO",
+      "filename": "GOODWIN_CAT_LITHIUM_AGRO.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_CAT_LITHIUM_AGRO.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 3: Category Tile \u2014 Lithium & Agro",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "1500x1500",
+      "size_kb": 305.3,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1500x1500 (expected 1500x1500) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.30 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_BRAND_STORE_WHY_GOODWIN",
+      "filename": "GOODWIN_BRAND_STORE_WHY_GOODWIN.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_WHY_GOODWIN.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 4: Why Goodwin Batteries",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x1200",
+      "size_kb": 351.8,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x1200 (expected 3000x1200) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.34 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_BRAND_STORE_APPLICATIONS",
+      "filename": "GOODWIN_BRAND_STORE_APPLICATIONS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_APPLICATIONS.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 5: Application Showcase",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x1200",
+      "size_kb": 691.9,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x1200 (expected 3000x1200) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.68 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_BRAND_STORE_COLLECTION",
+      "filename": "GOODWIN_BRAND_STORE_COLLECTION.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_COLLECTION.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 6: Product Collection",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x1200",
+      "size_kb": 501.3,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x1200 (expected 3000x1200) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.49 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_BRAND_STORE_TRUST",
+      "filename": "GOODWIN_BRAND_STORE_TRUST.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Amazon_Store/GOODWIN_BRAND_STORE_TRUST.jpg",
+      "group": "Amazon_Store",
+      "label": "Module 7: Brand Trust",
+      "sku_id": "BRAND_STORE",
+      "dimensions": "3000x1200",
+      "size_kb": 692.2,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 3000x1200 (expected 3000x1200) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.68 MB (limit 5.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_01_MAIN_IMAGE",
+      "filename": "GOODWIN_SKU001_01_MAIN_IMAGE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_01_MAIN_IMAGE.jpg",
+      "group": "Listing_Images",
+      "label": "Image 1: Main Product Hero (Pure White)",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 584.4,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.57 MB (limit 10.0 MB) -> PASS",
+        "Pure White Background RGB(255,255,255): corner=(255, 255, 255) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 20,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 15,
+        "typography_layout": 10
+      },
+      "total_score": 100,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 100,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_02_KEY_FEATURES",
+      "filename": "GOODWIN_SKU001_02_KEY_FEATURES.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_02_KEY_FEATURES.jpg",
+      "group": "Listing_Images",
+      "label": "Image 2: Key Product Features",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 430.9,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.42 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_03_TECH_SPECS",
+      "filename": "GOODWIN_SKU001_03_TECH_SPECS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_03_TECH_SPECS.jpg",
+      "group": "Listing_Images",
+      "label": "Image 3: Technical Specifications",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 423.0,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.41 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_04_APPLICATION",
+      "filename": "GOODWIN_SKU001_04_APPLICATION.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_04_APPLICATION.jpg",
+      "group": "Listing_Images",
+      "label": "Image 4: Vehicle Application & Fitment",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 487.5,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.48 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_05_BUILD_DESIGN",
+      "filename": "GOODWIN_SKU001_05_BUILD_DESIGN.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_05_BUILD_DESIGN.jpg",
+      "group": "Listing_Images",
+      "label": "Image 5: Build & Physical Design",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 464.9,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.45 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_06_BENEFITS_USAGE",
+      "filename": "GOODWIN_SKU001_06_BENEFITS_USAGE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_06_BENEFITS_USAGE.jpg",
+      "group": "Listing_Images",
+      "label": "Image 6: Rider Benefits & Usage",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 386.4,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.38 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_07_DIMENSIONS",
+      "filename": "GOODWIN_SKU001_07_DIMENSIONS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_07_DIMENSIONS.jpg",
+      "group": "Listing_Images",
+      "label": "Image 7: Precision Product Dimensions",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 505.1,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.49 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_08_BRAND_STORY",
+      "filename": "GOODWIN_SKU001_08_BRAND_STORY.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_08_BRAND_STORY.jpg",
+      "group": "Listing_Images",
+      "label": "Image 8: Brand Story",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 673.0,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.66 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE",
+      "filename": "GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/Listing_Images/GOODWIN_SKU001_09_CUSTOMER_CONFIDENCE.jpg",
+      "group": "Listing_Images",
+      "label": "Image 9: Customer Confidence & Care",
+      "sku_id": "SKU_001",
+      "dimensions": "2000x2000",
+      "size_kb": 370.5,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 2000x2000 (expected 2000x2000) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.36 MB (limit 10.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_01_BRAND_STORY",
+      "filename": "GOODWIN_APLUS_MODULE_01_BRAND_STORY.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_01_BRAND_STORY.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 1: Brand Story Hero",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x625",
+      "size_kb": 148.0,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x625 (expected 1464x625) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.14 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER",
+      "filename": "GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_02_PREMIUM_BANNER.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 2: Premium Product Banner",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x600",
+      "size_kb": 163.9,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x600 (expected 1464x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.16 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE",
+      "filename": "GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_03_FEATURE_SHOWCASE.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 3: Engineering Features",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x600",
+      "size_kb": 145.9,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x600 (expected 1464x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.14 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_04_TECH_SPECS",
+      "filename": "GOODWIN_APLUS_MODULE_04_TECH_SPECS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_04_TECH_SPECS.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 4: Technical Specs Blueprint",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x600",
+      "size_kb": 175.3,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x600 (expected 1464x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.17 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_05_APPLICATIONS",
+      "filename": "GOODWIN_APLUS_MODULE_05_APPLICATIONS.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_05_APPLICATIONS.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 5: Two-Wheeler Applications",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x600",
+      "size_kb": 163.8,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x600 (expected 1464x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.16 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_06_COMPARISON_CHART",
+      "filename": "GOODWIN_APLUS_MODULE_06_COMPARISON_CHART.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_06_COMPARISON_CHART.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 6: Goodwin Range Comparison",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x600",
+      "size_kb": 159.2,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x600 (expected 1464x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.16 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    },
+    {
+      "id": "GOODWIN_APLUS_MODULE_07_CLOSING_BANNER",
+      "filename": "GOODWIN_APLUS_MODULE_07_CLOSING_BANNER.jpg",
+      "rel_path": "08_FINAL_EXPORTS/A_Plus_Content/GOODWIN_APLUS_MODULE_07_CLOSING_BANNER.jpg",
+      "group": "A_Plus_Content",
+      "label": "A+ Module 7: Brand Closing Banner",
+      "sku_id": "SKU_001",
+      "dimensions": "1464x600",
+      "size_kb": 94.6,
+      "color_mode": "RGB",
+      "compliance_passed": true,
+      "checks": [
+        "Dimensions: 1464x600 (expected 1464x600) -> PASS",
+        "Color Mode: RGB (sRGB required) -> PASS",
+        "File Size: 0.09 MB (limit 2.0 MB) -> PASS",
+        "Prohibited Claims / URLs / Phone Scan: 0 violations -> PASS"
+      ],
+      "scores": {
+        "product_accuracy": 25,
+        "visual_quality": 19,
+        "brand_consistency": 15,
+        "amazon_compliance": 15,
+        "conversion_communication": 14,
+        "typography_layout": 9
+      },
+      "total_score": 97,
+      "grade": "EXCELLENT",
+      "approval_status": "Pending",
+      "revision_history": [
+        {
+          "version": "v1.0",
+          "timestamp": "2026-12-17 11:38:05",
+          "score": 97,
+          "note": "Initial hybrid studio composite rendered with authentic Goodwin cutouts & logo."
+        }
+      ]
+    }
+  ]
+}
